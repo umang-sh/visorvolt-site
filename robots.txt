@@ -1,7 +1,6 @@
 # Search engines and AI answer engines may read the site.
 User-agent: *
 Allow: /
-Disallow: /demo.html
 
 # Crawlers that collect training data for AI models may not.
 User-agent: GPTBot
