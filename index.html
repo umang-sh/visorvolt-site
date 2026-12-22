@@ -100,11 +100,11 @@
     <span></span><span></span><span></span>
   </button>
   <div class="nav-links" id="nav-links">
-    <a href="#checks">Checks</a>
-    <a href="#product">Product</a>
+    <a href="use-cases/">Use cases</a>
+    <a href="checks/">Checks</a>
+    <a href="product/">Product</a>
     <a href="case-studies/">Customers</a>
     <a href="proof/">Proof</a>
-    <a href="#self-improving">Self-improving</a>
     <a href="vision/">Vision</a>
     <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="nav-cta">Start with one check</a>
   </div>
@@ -187,6 +187,47 @@
 </section>
 <!-- /BUILD:LIVE -->
 
+<!-- USE CASES: what customers use it for, right under the live proof (Umang 22 Dec) -->
+<section class="sec sec--alt" id="uses" aria-labelledby="uses-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">What you use it for</p>
+      <h2 id="uses-h">Every count and check keeps the clip. <em>That&rsquo;s your proof.</em></h2></div>
+      <p class="section-sub">Settle the argument with video, not with paperwork.</p>
+    </div>
+    <ul class="uc">
+        <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5v22M7 9h18M7 9l-4 9h8zM25 9l-4 9h8zM11 27h10"/></svg></span><h3>Settle disputes</h3><p>A supplier says 50 cartons, you counted 48. Show the clip of each one.</p></li>
+        <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 21V10h15v11M18 14h6l5 4v3h-11M8 24.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM23 24.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg></span><h3>Dispatch record</h3><p>Every truck and every carton loaded, with the time and the video.</p></li>
+        <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4l10 4v8c0 6-4.5 10-10 12C10.5 26 6 22 6 16V8zM11.5 16l3.5 3.5 6-7"/></svg></span><h3>Quality control</h3><p>Catch the missing cap, the open seal or the damaged box before it ships.</p></li>
+        <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="17" r="11"/><path d="M16 17l5-5M13 3h6"/></svg></span><h3>Efficiency</h3><p>Cartons packed per hour, time at the dock, truck turnaround. Measured, not guessed.</p></li>
+        <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="7" width="20" height="18" rx="2"/><path d="M23 13l6-3v12l-6-3M10 12.5v7l6-3.5z"/></svg></span><h3>Visual proof</h3><p>Find the clip for any count or check, for audits, customers and your own team.</p></li>
+    </ul>
+    <p class="more-link"><a class="text-link" href="use-cases/">All five use cases, with real results &rarr;</a></p>
+  </div>
+</section>
+
+<!-- DEFECTS: defect detection up front, real model outputs (Umang 22 Dec) -->
+<section class="sec" id="defects" aria-labelledby="def-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Defect detection</p>
+      <h2 id="def-h">It doesn&rsquo;t just count. <em>It finds what&rsquo;s wrong.</em></h2></div>
+      <p class="section-sub">Missing caps, open circuits, cracks, rust, broken strands, crop disease. Every picture below is real output from a VisorVolt model.</p>
+    </div>
+    <div class="df-wrap">
+      <div class="df-stat"><p class="df-fig">93%</p><p class="df-lab"><b>of problem photos flagged</b> on 74 telecom towers the system had never seen. 42 of 45.</p></div>
+      <div class="df-grid">
+      <figure class="df"><img src="assets/defects/pcb-open.jpg" alt="Electronics manufacturing: open-circuit defects found on a circuit board, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><b>Electronics</b><span>Open circuits on a board</span></figcaption></figure>
+      <figure class="df"><img src="assets/defects/cable-damage.jpg" alt="Industrial: broken strands found in a steel cable, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><b>Industrial</b><span>Broken strands in a cable</span></figcaption></figure>
+      <figure class="df"><img src="assets/defects/corrosion-bi3q3.jpg" alt="Civil structures: cracks found on a bridge, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><b>Civil structures</b><span>Cracks on a bridge</span></figcaption></figure>
+      <figure class="df"><img src="assets/defects/leaf-disease-nsdsr.jpg" alt="Agriculture: crop mildew found on a leaf, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><b>Agriculture</b><span>Mildew on a leaf</span></figcaption></figure>
+      <figure class="df"><img src="assets/defects/wind-corrosion.jpg" alt="Energy: corrosion found on a wind turbine blade, real output from a VisorVolt model" loading="lazy" decoding="async" width="900" height="900"><figcaption><b>Energy</b><span>Corrosion on a blade</span></figcaption></figure>
+      </div>
+    </div>
+    <p class="more-link"><a class="text-link" href="checks/">Everything it checks &rarr;</a></p>
+  </div>
+</section>
+
 <!-- 3 WHAT IT CHECKS: the list and the industry footage read as one component -->
 <section class="sec sec--alt" id="checks" aria-labelledby="checks-h">
   <div class="wrap">
@@ -213,18 +254,6 @@
           <li>Manufacturing</li><li>Automotive parts</li><li>Telecom towers</li><li>Retail</li><li>Construction</li>
         </ul>
       </div>
-    </div>
-
-    <!-- WHAT YOU USE IT FOR: the business outcomes of the checks (Umang 22 Dec) -->
-    <div class="uses-wrap">
-      <h3 class="uses-h">What you use it for <span>Every check keeps the clip, so every answer comes with proof.</span></h3>
-      <ul class="uses">
-        <li><span class="uses-k">01</span><h4>Settle disputes</h4><p>A supplier says 50 cartons, you counted 48. Show the clip of each one.</p></li>
-        <li><span class="uses-k">02</span><h4>Dispatch record</h4><p>Every truck and every carton loaded, with the time and the video.</p></li>
-        <li><span class="uses-k">03</span><h4>Quality control</h4><p>Catch the missing cap, the open seal or the damaged box before it ships.</p></li>
-        <li><span class="uses-k">04</span><h4>Efficiency</h4><p>Cartons packed per hour, time at the dock, truck turnaround. Measured, not guessed.</p></li>
-        <li><span class="uses-k">05</span><h4>Visual proof</h4><p>Find the clip for any count or check, for audits, customers and your own team.</p></li>
-      </ul>
     </div>
   </div>
 </section>
@@ -280,40 +309,42 @@
     <div class="prod-end">
       <p class="prod-note"><b>Live today:</b> count checks in production at a customer, running on site with no internet, with every mismatch going to a person with the clip. <b>In development:</b> the full check catalogue, the next step on every review card, and learning from your team&rsquo;s reviews.</p>
       <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="btn-primary">Start with one check &rarr;</a>
+      <a class="text-link" href="product/">The product in full &rarr;</a>
     </div>
   </div>
 </section>
 
 <!-- BAND: where this is going. The full version is the Vision page. -->
-<!-- Founder, 22 Dec 2026: this band says "decision engine" and "labelled data" in so many words. The build check
-     allows the word "labelled" between the two VISION markers only (here and on the Vision page).
-     Only Today is sold. Nothing here says agents or robots use this data yet, or that anything decides on its own. -->
+<!-- Founder, 23 Dec 2026: the vision band. "Make physical work as measurable and fixable as software." No dates and no
+     ready/not-ready tags here; people stay in charge. Never "decision engine", "physical AI", robots or selling data. -->
 <!-- VISION -->
 <section class="sec sec--band sec--horizon" id="vision" aria-labelledby="hz-h">
   <span id="horizon" class="anchor"></span>
   <div class="wrap vb">
     <div class="vb-copy">
-      <p class="eyebrow">Where this is going</p>
-      <h2 id="hz-h">First your checks. Then your decision engine.</h2>
-      <p class="section-sub">Every check your team approves is kept. That record grows into two things: <strong>the engine your operations decide with,</strong> and <strong>trained, labelled data for your AI agents and robots.</strong></p>
+      <p class="eyebrow">Our vision</p>
+      <h2 id="hz-h">Make physical work as measurable and fixable as software.</h2>
+      <p class="section-sub">Software teams see every error and fix it fast. Most physical work still runs on registers and guesses. <strong>VisorVolt becomes your operations team&rsquo;s helping hand:</strong> it sees what happened, knows how sure it is, and tells your team what to do next.</p>
       <ul class="vb-two">
-        <li><b>Your decision engine</b><span class="tag-illus">In development</span></li>
-        <li><b>Data for your agents and robots</b><span class="tag-illus">Where we are heading</span></li>
+        <li><b>It sees, and knows how sure it is</b></li>
+        <li><b>It tells your team what to do next</b></li>
       </ul>
-      <p class="vb-note">Today is what we sell. No agent or robot uses this data today. <a class="text-link" href="vision/">The full vision &rarr;</a></p>
+      <p class="vb-note">Your people still make the call. <a class="text-link" href="vision/">The full vision &rarr;</a></p>
     </div>
 <!-- BUILD:ENGINE -->
 <figure class="de">
-      <div class="de-head"><span class="tag-illus">Where we&rsquo;re heading</span><span class="tag-illus">Illustration</span></div>
-      <div class="de-flow" role="img" aria-label="Diagram of the decision engine, where we are heading. Four things go in: camera checks, your records, barcode and RFID scans, and your decision log. The decision engine matches the cameras to your records, spots the mismatch and learns from your team&rsquo;s approvals. One suggested decision comes out: re-inspect the lot, rust on 3 bolts. Your person approves, edits or rejects it.">
-        <div class="de-stage"><span class="de-k">What goes in</span><ul class="de-in"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10h14a2.5 2.5 0 012.5 2.5v7A2.5 2.5 0 0119 22H5a2.5 2.5 0 01-2.5-2.5v-7A2.5 2.5 0 015 10zM21.5 14l7-3.5v11l-7-3.5z"/><circle cx="8" cy="14.5" r="1.6"/></svg><b>Camera checks</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h12l6 6v18H8zM20 4v6h6M12 16h10M12 20h10M12 24h6"/></svg><b>Your records</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10V6h4M28 10V6h-4M4 22v4h4M28 22v4h-4M9 10v12M13 10v12M17 10v12M20 10v12M24 10v12"/></svg><b>Barcode and RFID scans</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20v22H6zM10 11l2.5 2.5L17 9M10 20l2.5 2.5L17 18M20 12h3M20 21h3"/></svg><b>Your decision log</b></li></ul></div>
+      <div class="de-head"><span class="de-k">Your operations team&rsquo;s helping hand</span><span class="tag-illus">Illustration</span></div>
+      <div class="de-flow" role="img" aria-label="Diagram: what your site already knows goes in: cameras, drones and phone photos, scans and weighbridge, slips, sheets and records, and your team&rsquo;s past calls. VisorVolt sees what happened, measures how sure it is, spots the mismatch and learns from your team. What to do next comes out, in any industry: open a re-inspect on a telecom tower with rust on 3 bolts, hold a lot of auto parts with a scratch on a machined part, or recount before the gate pass because the camera counted 48 and the slip says 50. Your person approves, edits or rejects it.">
+        <div class="de-stage"><span class="de-k">What goes in</span><ul class="de-in"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10h14a2.5 2.5 0 012.5 2.5v7A2.5 2.5 0 0119 22H5a2.5 2.5 0 01-2.5-2.5v-7A2.5 2.5 0 015 10zM21.5 14l7-3.5v11l-7-3.5z"/><circle cx="8" cy="14.5" r="1.6"/></svg><b>Cameras, drones and phone photos</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10V6h4M28 10V6h-4M4 22v4h4M28 22v4h-4M9 10v12M13 10v12M17 10v12M20 10v12M24 10v12"/></svg><b>Scans and weighbridge</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h12l6 6v18H8zM20 4v6h6M12 16h10M12 20h10M12 24h6"/></svg><b>Slips, sheets and records</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20v22H6zM10 11l2.5 2.5L17 9M10 20l2.5 2.5L17 18M20 12h3M20 21h3"/></svg><b>Your team&rsquo;s past calls</b></li></ul></div>
         <span class="de-arrow" aria-hidden="true"><i></i></span>
-        <div class="de-stage de-stage--core"><div class="de-core"><b>Decision engine</b><span>Match. Spot. Learn.</span></div></div>
+        <div class="de-stage de-stage--core"><div class="de-core"><b>VisorVolt</b><span>See. Measure. Spot. Learn.</span></div></div>
         <span class="de-arrow de-arrow--out" aria-hidden="true"><i></i></span>
-        <div class="de-stage"><span class="de-k">What it suggests</span>
-          <div class="de-card"><b>Re-inspect the lot</b><small>Rust on 3 bolts</small><span class="de-act"><i class="ok">Approve</i><i>Edit</i><i>Reject</i></span></div></div>
+        <div class="de-stage"><span class="de-k">What to do next</span>
+          <div class="de-card"><span class="de-ind">Telecom tower</span><b>Open a re-inspect</b><small>Rust on 3 bolts at the joint, photo attached</small><span class="de-act"><i class="ok">Approve</i><i>Edit</i><i>Reject</i></span></div>
+          <div class="de-card de-card--sm"><span class="de-ind">Auto parts</span><b>Hold the lot</b><small>Scratch on a machined part, clip attached</small></div>
+          <div class="de-card de-card--sm"><span class="de-ind">Dispatch</span><b>Recount before the gate pass</b><small>Camera 48, slip 50, clip attached</small></div></div>
       </div>
-      <figcaption><b>Everything you already know goes in. A suggested decision comes out.</b> Your person approves, edits or rejects it. Nothing acts on its own.</figcaption>
+      <figcaption><b>Everything your site already knows goes in. What to do next comes out.</b> Your person approves, edits or rejects it. Nothing acts on its own.</figcaption>
     </figure>
 <!-- /BUILD:ENGINE -->
   </div>
@@ -423,7 +454,7 @@
     <div class="pf">
 <!-- BUILD:DOMLG -->
       <figure class="dom dom--lg"><img src="assets/domains/construction-safety-gsnvb.jpg" alt="Construction: people on site, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Construction</span><span class="dom-meta">Site safety</span><span class="dom-score">96%</span><span class="dom-bar" style="--v:96%"></span></figcaption></figure>
-      <figure class="dom dom--lg"><img src="assets/defects/pcb-open.jpg" alt="Electronics manufacturing: open-circuit defects found on an inspection frame the model had never seen" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Electronics</span><span class="dom-meta">Board inspection</span><span class="dom-score">96%</span><span class="dom-bar" style="--v:96%"></span></figcaption></figure>
+      <figure class="dom dom--lg"><img src="assets/domains/truck-movement.jpg" alt="Logistics: chassis found in a container terminal, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Logistics</span><span class="dom-meta">Container terminal</span><span class="dom-score">93%</span><span class="dom-bar" style="--v:93%"></span></figcaption></figure>
 <!-- /BUILD:DOMLG -->
       <div class="stats stats--col">
         <div class="stat"><p class="stat-fig">89%</p><p class="stat-lab"><b>of the accuracy of a system built from thousands of examples</b>, from a few dozen. Median across 39 public datasets.</p></div>
@@ -432,10 +463,10 @@
       </div>
     </div>
 <!-- BUILD:DOMSM -->
-<div class="dom-strip"><figure class="dom dom--sm"><img src="assets/domains/truck-movement.jpg" alt="Logistics: chassis found in a container terminal, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Logistics</span><span class="dom-meta">Container terminal</span><span class="dom-score">93%</span><span class="dom-bar" style="--v:93%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/domains/document-parts.jpg" alt="Documents: tables found on a page, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Documents</span><span class="dom-meta">Tables on a page</span><span class="dom-score">97%</span><span class="dom-bar" style="--v:97%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/domains/cell-towers.jpg" alt="Telecom: tower joints, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Telecom</span><span class="dom-meta">Tower joints</span><span class="dom-score">75%</span><span class="dom-bar" style="--v:75%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/defects/leaf-disease-nsdsr.jpg" alt="Agriculture: crop mildew found on a leaf, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Agriculture</span><span class="dom-meta">Crop mildew</span><span class="dom-score">80%</span><span class="dom-bar" style="--v:80%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/defects/corrosion-bi3q3.jpg" alt="Civil structures: cracks found on a bridge, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Civil structures</span><span class="dom-meta">Structural cracking</span><span class="dom-score">79%</span><span class="dom-bar" style="--v:79%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/defects/cable-damage.jpg" alt="Industrial: a cable break found, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Industrial</span><span class="dom-meta">Cable break</span><span class="dom-score">60%</span><span class="dom-bar" style="--v:60%"></span></figcaption></figure></div>
+
 <!-- /BUILD:DOMSM -->
     <div class="pf-foot">
-      <p class="dom-foot"><span class="dom-key" aria-hidden="true"></span>Real model outputs. Bars: share of the accuracy of a system built from thousands of examples, reached from a few dozen. Line: the 55% pass mark. Cable break at 60% is our weakest, shown on purpose.</p>
+      <p class="dom-foot"><span class="dom-key" aria-hidden="true"></span>Real model outputs. Bars: share of the accuracy of a system built from thousands of examples, reached from a few dozen. Line: the 55% pass mark. The weakest result, 60% on a cable break, is on the proof page.</p>
       <p class="pf-links"><a class="text-link" href="proof/">All the proof, and how we measured &rarr;</a><a class="text-link" href="why/">Why general AI is not enough &rarr;</a></p>
     </div>
   </div>
@@ -492,7 +523,7 @@
       </text>
     </svg></a><p class="footer-tag">Domain-agnostic vision</p></div>
     <div class="footer-groups">
-    <div class="footer-group"><h2 class="footer-h">Product</h2><a href="#checks">What it checks</a><a href="#product">The product</a><a href="#how">How it works</a><a href="no-internet/">Runs with no internet</a></div>
+    <div class="footer-group"><h2 class="footer-h">Product</h2><a href="use-cases/">Use cases</a><a href="checks/">What it checks</a><a href="product/">The product</a><a href="no-internet/">Runs with no internet</a></div>
     <div class="footer-group"><h2 class="footer-h">Proof</h2><a href="proof/">The proof</a><a href="why/">Why general AI is not enough</a><a href="self-improving/">Self-improving</a><a href="vision/">Vision</a></div>
     <div class="footer-group"><h2 class="footer-h">Customers and partners</h2><a href="case-studies/healthfields/">Healthfields</a><a href="partners/prolifics/">Prolifics</a><a href="partners/zebra/">Zebra Technologies</a></div>
     <div class="footer-group"><h2 class="footer-h">Company</h2><a href="news/">News</a><a href="founder/">Founder</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/company/visorvolt/">LinkedIn</a></div>
