@@ -3,33 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VisorVolt: 40 images. Any domain.</title>
-<meta name="description" content="40 images per site, and we pick and label them. A median 89% of a fully hand-labeled model across 39 public datasets. Runs on your own hardware with no internet.">
+<meta name="theme-color" content="#F4F6F9">
+<title>VisorVolt: Camera checks for counts, inspections and quality, in any industry</title>
+<meta name="description" content="Counts, inspections and quality checks on the cameras you already have, in any industry. Our engineer sets it up. Days, not months. Runs with no internet.">
 <link rel="canonical" href="https://visorvolt.ai/">
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VisorVolt">
 <meta property="og:url" content="https://visorvolt.ai/">
-<meta property="og:title" content="VisorVolt: 40 images. Any domain.">
-<meta property="og:description" content="40 images per site, and we pick and label them. A median 89% of a fully hand-labeled model across 39 public datasets. Runs on your own hardware with no internet.">
-<meta property="og:image" content="https://visorvolt.ai/assets/og-image.png">
+<meta property="og:title" content="VisorVolt: Camera checks for counts, inspections and quality, in any industry">
+<meta property="og:description" content="Counts, inspections and quality checks on the cameras you already have, in any industry. Our engineer sets it up. Days, not months. Runs with no internet.">
+<meta property="og:image" content="https://visorvolt.ai/assets/og/home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VisorVolt: 40 images. Any domain.">
-<!-- Twitter -->
+<meta property="og:image:alt" content="VisorVolt: two cartons short, a cap missing, a bolt rusted. Your cameras catch it.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VisorVolt: 40 images. Any domain.">
-<meta name="twitter:description" content="40 images per site, and we pick and label them. A median 89% of a fully hand-labeled model across 39 public datasets. Runs on your own hardware with no internet.">
-<meta name="twitter:image" content="https://visorvolt.ai/assets/og-image.png">
+<meta name="twitter:title" content="VisorVolt: Camera checks for counts, inspections and quality, in any industry">
+<meta name="twitter:description" content="Counts, inspections and quality checks on the cameras you already have, in any industry. Our engineer sets it up. Days, not months. Runs with no internet.">
+<meta name="twitter:image" content="https://visorvolt.ai/assets/og/home.png">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon_32.png">
 <link rel="apple-touch-icon" sizes="192x192" href="icon_192.png">
-<link rel="preload" as="image" type="image/webp" imagesrcset="assets/hero-set/01-telecom-900.webp 900w, assets/hero-set/01-telecom-1800.webp 1800w" imagesizes="100vw" fetchpriority="high">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="assets/fonts/DMSans-normal-151a53.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/PlayfairDisplay-normal-542c91.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-display700-6408db.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 <!-- BUILD:JSONLD -->
 <script type="application/ld+json">
 {
@@ -43,7 +41,7 @@
    "url": "https://visorvolt.ai/",
    "logo": "https://visorvolt.ai/icon_192.png",
    "email": "umang@visorvolt.ai",
-   "description": "Vision AI that learns a new site from 40 images and keeps improving after it ships. Counting and inspection run on the customer's own hardware with no internet.",
+   "description": "Camera checks for counts, inspections and quality on the cameras a site already has, in any industry. Set up for each site by our engineer, measured before go-live, self-improving after, and run on site with no internet.",
    "address": {
     "@type": "PostalAddress",
     "streetAddress": "Allerton Street",
@@ -78,864 +76,426 @@
 </script>
 <!-- /BUILD:JSONLD -->
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 
 <!-- BUILD:NAV -->
 <nav>
   <a class="nav-logo" href="./">
-    <svg viewBox="0 0 500 100" role="img" aria-label="VisorVolt">
-      <polygon points="50,10 84,30 84,70 50,90 16,70 16,30" fill="none" stroke="#1E4080" stroke-width="5" stroke-linejoin="round"/>
+    <svg viewBox="0 0 300 100" role="img" aria-label="VisorVolt">
+      <polygon points="50,10 84,30 84,70 50,90 16,70 16,30" fill="none" class="lg-h" stroke-width="5" stroke-linejoin="round"/>
       <polyline points="16,30 50,10 84,30" fill="none" stroke="#E07B00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <polygon points="50,26 72,38 72,62 50,74 28,62 28,38" fill="none" stroke="#1E4080" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="50,26 72,38 72,62 50,74 28,62 28,38" fill="none" class="lg-h" stroke-width="2" stroke-linejoin="round"/>
       <line x1="16" y1="50" x2="84" y2="50" stroke="#E07B00" stroke-width="2.5" stroke-linecap="round"/>
       <circle cx="16" cy="30" r="3.5" fill="#E07B00"/>
-      <circle cx="84" cy="30" r="3.5" fill="#1E4080" stroke="#E07B00" stroke-width="2"/>
+      <circle cx="84" cy="30" r="3.5" class="lg-hf" stroke="#E07B00" stroke-width="2"/>
       <polygon points="50,28 40,48 49,48 44,64 62,49 52,49 57,28" fill="#E07B00"/>
-      <text font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="800" letter-spacing="-1">
-        <tspan x="100" y="58" fill="#FFFFFF">Visor</tspan><tspan fill="#BF7B30">Volt</tspan>
+      <text font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="800" letter-spacing="-1">
+        <tspan x="100" y="66" class="lg-a">Visor</tspan><tspan class="lg-b">Volt</tspan>
       </text>
-      <text x="100" y="78" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#6B8BB0" letter-spacing="2.5">DOMAIN-AGNOSTIC VISION</text>
     </svg>
   </a>
+  <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="nav-cta nav-cta--m">Start with one check</a>
   <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
     <span></span><span></span><span></span>
   </button>
   <div class="nav-links" id="nav-links">
-    <a href="#domains">Proof</a>
-    <a href="#platform">How It Works</a>
+    <a href="#checks">Checks</a>
+    <a href="#product">Product</a>
     <a href="case-studies/">Customers</a>
-    <a href="partners/">Partners</a>
-    <a href="news/">News</a>
-    <a href="mailto:umang@visorvolt.ai?subject=Start%20with%2040%20images" class="nav-cta">Start with 40 images</a>
+    <a href="proof/">Proof</a>
+    <a href="#self-improving">Self-improving</a>
+    <a href="vision/">Vision</a>
+    <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="nav-cta">Start with one check</a>
   </div>
 </nav>
 <!-- /BUILD:NAV -->
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-scanline"></div>
-  <div class="hero-run" id="hero-run" role="img" aria-label="Real detections across five industries: telecom antennas, construction site safety, warehouse pallets, grid crossarms, sacks counted in a container">
-    <div class="hs active" data-cap="Telecom &middot; panel antennas + RRUs"><img src="assets/hero-set/01-telecom-900.webp" srcset="assets/hero-set/01-telecom-900.webp 900w, assets/hero-set/01-telecom-1800.webp 1800w" sizes="100vw" width="1800" height="1013" alt="" fetchpriority="high" decoding="async"></div>
-    <div class="hs" data-src="assets/hero-set/02-construction-900.webp" data-src-lg="assets/hero-set/02-construction-1800.webp" data-cap="Construction &middot; site safety, people on site"></div>
-    <div class="hs" data-src="assets/hero-set/03-warehouse-count-900.webp" data-src-lg="assets/hero-set/03-warehouse-count-1800.webp" data-cap="Warehouse &middot; pallets found and counted"></div>
-    <div class="hs" data-src="assets/hero-set/04-crossarm-900.webp" data-src-lg="assets/hero-set/04-crossarm-1800.webp" data-cap="Grid &middot; held-out circuit, never trained on"></div>
-    <div class="hs" data-src="assets/hero-set/05-sacks-900.webp" data-src-lg="assets/hero-set/05-sacks-1800.webp" data-cap="Logistics &middot; 109 sacks counted, 0 false"></div>
-  </div>
-  <div class="hero-overlay"></div>
-  <div class="hero-grid-lines"></div>
-  <div class="hero-content">
+<main id="main">
+
+<!-- Home page, design pass of 22 Dec 2026: seven sections and two short bands. The long versions of the vision,
+     "why general AI is not enough", self-improving, the proof and the founder live on their own pages. -->
+
+<!-- 1 HERO -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
 <!-- BUILD:FLASH -->
-<div class="hf-wrap" role="region" aria-roledescription="carousel" aria-label="Latest news"><div class="hf-viewport"><a class="hero-flash is-active" href="news/prolifics-partnership/"><span class="hf-new">New</span><span class="hf-kind">Partnership</span><span class="hf-text">VisorVolt and Prolifics sign a systems integrator partnership</span><span class="hf-go" aria-hidden="true">&rarr;</span></a><a class="hero-flash" href="news/zebra-isv-partner/" aria-hidden="true" tabindex="-1"><span class="hf-new">New</span><span class="hf-kind">Partnership</span><span class="hf-text">VisorVolt becomes a Zebra Technologies Registered ISV</span><span class="hf-go" aria-hidden="true">&rarr;</span></a><a class="hero-flash" href="news/healthfields-live/" aria-hidden="true" tabindex="-1"><span class="hf-new">New</span><span class="hf-kind">Customer</span><span class="hf-text">Healthfields counts cartons with VisorVolt, live in production</span><span class="hf-go" aria-hidden="true">&rarr;</span></a></div><div class="hf-controls"><button type="button" class="hf-pause" aria-label="Pause news" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><rect class="i-pause" x="2" y="1.5" width="2.6" height="9" rx=".6"/><rect class="i-pause" x="7.4" y="1.5" width="2.6" height="9" rx=".6"/><path class="i-play" d="M3 1.5v9l7.5-4.5z"/></svg></button><span class="hf-dots"><button type="button" class="hf-dot" aria-label="Show news 1 of 3" aria-current="true"><span></span></button><button type="button" class="hf-dot" aria-label="Show news 2 of 3"><span></span></button><button type="button" class="hf-dot" aria-label="Show news 3 of 3"><span></span></button></span></div></div>
+<a class="news-pill" href="news/cpai-features-healthfields-deployment/"><span class="np-k">In the press</span><span class="np-t">Featured by the Canadian Physical AI Institute</span><span class="np-go" aria-hidden="true">&rarr;</span></a>
 <!-- /BUILD:FLASH -->
-    <div class="hero-tag">// Domain-Agnostic Vision</div>
-    <h1>Any domain. 40 images.<br><em>A working detector.</em></h1>
-    <p class="hero-sub">Label 40 images. Get a detector that finds what you asked for, on your own imagery, in days. <strong>Tested on 39 public datasets we didn&rsquo;t pick, and it worked on every one.</strong></p>
-    <div class="hero-actions">
-      <a href="mailto:umang@visorvolt.ai?subject=Start%20with%2040%20images" class="btn-primary">Start with 40 images &rarr;</a>
-      <a href="#platform" class="btn-outline">See how it works</a>
-    </div>
-<a href="#domains" class="hero-more">See all 39 datasets &rarr;</a>
-  </div>
-  <div class="hero-meta">
-    <div class="hero-cap"><b id="hero-cap-t">Telecom &middot; panel antennas + RRUs</b><br>Real model output &middot; 40 labelled images</div>
-    <div class="hero-dots" id="hero-dots"></div>
-  </div>
-</section>
-<!-- BUILD:PROOF -->
-<section class="proof-band" aria-labelledby="proof-h">
-  <div class="section-inner">
-  <h2 class="pb-h" id="proof-h"><span class="live-dot" aria-hidden="true"></span>Live in production. Delivered with global partners.</h2>
-  <div class="pb-grid">
-  <a class="pb-card" href="case-studies/healthfields/">
-    <span class="pb-k">Customer &middot; live in production</span>
-    <span class="pb-logo"><span class="logo-plate logo-plate--hf"><picture><source type="image/webp" srcset="assets/case-studies/healthfields/healthfields-logo-240.webp 240w, assets/case-studies/healthfields/healthfields-logo-480.webp 480w" sizes="118px"><img src="assets/case-studies/healthfields/healthfields-logo-480.jpg" srcset="assets/case-studies/healthfields/healthfields-logo-240.jpg 240w, assets/case-studies/healthfields/healthfields-logo-480.jpg 480w" sizes="118px" width="118" height="68" alt="Healthfields"></picture></span></span>
-    <span class="pb-title">Healthfields counts cartons on the cameras it already had</span>
-    <span class="pb-sub">Within 1% of a person&rsquo;s count on a held-out day.</span>
-    <span class="pb-go">Read the live case study &rarr;</span>
-  </a>
-  <a class="pb-card" href="partners/prolifics/">
-    <span class="pb-k">Systems integrator partner</span>
-    <span class="pb-logo"><span class="logo-plate"><img src="assets/partners/prolifics-wordmark.png" alt="Prolifics" width="214" height="32"></span></span>
-    <span class="pb-title">Prolifics delivers VisorVolt in every industry</span>
-    <span class="pb-sub">A global systems integrator with 2,000+ experts.</span>
-    <span class="pb-go">See the partnership &rarr;</span>
-  </a>
-  <a class="pb-card" href="partners/zebra/">
-    <span class="pb-k">ISV partner</span>
-    <span class="pb-logo"><span class="zebra-mark"><img src="assets/partners/zebra-logo-white.svg" alt="Zebra Technologies" width="150" height="46"></span></span>
-    <span class="pb-title">Zebra Technologies Registered ISV</span>
-    <span class="pb-sub">In North America and Asia-Pacific.</span>
-    <span class="pb-go">What it means for you &rarr;</span>
-  </a>
-  </div>
-  </div>
-</section>
-<!-- /BUILD:PROOF -->
-
-<section id="domains">
-  <div class="section-inner">
-    <div class="eyebrow reveal">// The Proof</div>
-    <h2 class="reveal">39 datasets. None of them ours.<br><em>None of them failed.</em></h2>
-    <p class="sec-lede">Assets first, then damage. Every box is a real detection on a held-out frame.</p>
-
-    <div class="proof-row">
-      <div class="proof-head">
-        <span class="proof-num">Assets</span>
-        <p class="sec-lede">Pass mark set <strong>before</strong> we ran: under 55% of a fully-labeled model counts as a failure. <strong>Zero of 39 hit it</strong>, with no per-domain tuning and no architecture changes.</p>
+      <p class="eyebrow">Camera checks <span aria-hidden="true">&middot;</span> Any industry</p>
+      <h1 id="hero-h"><span>Two cartons short.</span> <span>A cap missing.</span> <span>A bolt rusted.</span> <span>Your cameras <em>catch it.</em></span></h1>
+      <p class="hero-sub"><strong>Counts, inspections and quality checks</strong> on the cameras you already have. Our engineer sets it up. <strong>Days, not months.</strong></p>
+      <div class="hero-actions">
+        <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="btn-primary">Start with one check &rarr;</a>
+        <a href="assets/video/story.mp4" class="btn-play" data-story><span class="bp-ic" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg></span>Watch the 60-second story</a>
       </div>
-      <div class="dom-grid">
-      <figure class="dom-card">
-        <img src="assets/domains/cell-towers.jpg" alt="Telecom, real detections from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Telecom</span>
-          <span class="dom-meta">Tower joints · public benchmark · <code>joint</code></span>
-          <span class="dom-score">75%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/domains/construction-safety-gsnvb.jpg" alt="Construction, real detections from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Construction</span>
-          <span class="dom-meta">Site safety · <code>person</code></span>
-          <span class="dom-score">96%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/domains/flir-camera-objects.jpg" alt="Thermal, real detections from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Thermal</span>
-          <span class="dom-meta">Night imagery · <code>person</code></span>
-          <span class="dom-score">77%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/domains/stomata-cells.jpg" alt="Microscopy, real detections from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Microscopy</span>
-          <span class="dom-meta">Plant stomata · <code>open</code></span>
-          <span class="dom-score">82%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/domains/truck-movement.jpg" alt="Logistics, chassis detection in a container terminal, real output from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Logistics</span>
-          <span class="dom-meta">Container terminal · <code>otr_chassis</code></span>
-          <span class="dom-score">93%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/domains/aerial-pool.jpg" alt="Aerial survey, real detections from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Aerial Survey</span>
-          <span class="dom-meta">Overhead drone · <code>bodysurface</code></span>
-          <span class="dom-score">85%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/domains/document-parts.jpg" alt="Documents, real detections from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Documents</span>
-          <span class="dom-meta">Table extraction · <code>table</code></span>
-          <span class="dom-score">97%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/domains/sacks.jpg" alt="Jute sacks detected on a pallet stack by a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Bulk Goods</span>
-          <span class="dom-meta">Jute sacks &middot; <code>sack</code></span>
-          <span class="dom-score">83%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
     </div>
-    
-      <p class="dom-foot">Every percentage is measured against a model trained on that task&rsquo;s <em>entire</em> labeled dataset, the annotation project you would otherwise be paying for. <strong>Forty images gets you most of the way there.</strong></p>
 
-      <div class="cap-strip">
-        <div class="cap-head">Proven across the three ways you actually capture</div>
-        <div class="cap-items">
-          <div class="cap-item">
-            <svg viewBox="0 0 56 38" aria-hidden="true"><g fill="none" stroke="#D49040" stroke-width="1.5" stroke-linecap="round"><ellipse cx="9" cy="7" rx="7" ry="2.4"/><ellipse cx="47" cy="7" rx="7" ry="2.4"/><path d="M9 9 L21 15 M47 9 L35 15"/><rect x="21" y="14" width="14" height="8" rx="2.5"/><path d="M25 22 L22 27 M31 22 L34 27" stroke-opacity=".5" stroke-dasharray="2.5 2.5"/><path d="M14 33 h28" stroke-opacity=".38"/></g></svg>
-            <b>Drone &amp; aerial</b>
-            <span>Oblique and nadir flight imagery: the telecom, aerial-survey and grid tiles above.</span>
-          </div>
-          <div class="cap-item">
-            <svg viewBox="0 0 56 38" aria-hidden="true"><g fill="none" stroke="#D49040" stroke-width="1.5" stroke-linecap="round"><path d="M12 4 v29"/><path d="M12 7 h6"/><rect x="17" y="4" width="11" height="7" rx="2"/><path d="M24 11 L18 30 M27 11 L40 30" stroke-opacity=".45" stroke-dasharray="3 3"/><path d="M8 33 h40" stroke-opacity=".38"/></g></svg>
-            <b>Pole &amp; mast, looking down</b>
-            <span>Fixed cameras over a yard or aisle: the container-terminal tile, and the warehouse counts below.</span>
-          </div>
-          <div class="cap-item">
-            <svg viewBox="0 0 56 38" aria-hidden="true"><g fill="none" stroke="#D49040" stroke-width="1.5" stroke-linecap="round"><rect x="8" y="12" width="20" height="13" rx="2.5"/><path d="M28 16 l8-4 v13 l-8-4z"/><path d="M13 12 l2.5-3.5 h7 L25 12"/><path d="M36 17 l12-4 M36 22 l12 4" stroke-opacity=".4" stroke-dasharray="3 3"/><path d="M4 33 h48" stroke-opacity=".38"/></g></svg>
-            <b>Ground level &amp; handheld</b>
-            <span>Phone, body-cam and vehicle imagery: the construction, thermal and bulk-goods tiles.</span>
-          </div>
+    <div class="hero-visual">
+      <figure class="monitor">
+        <div class="hv-run" id="hero-run" role="img" aria-label="Illustration of three scenes a site camera sees: cartons unloaded at a dock, bottles passing a capping machine with one cap missing, and a bolted steel joint with rusted bolts">
+          <div class="hs active" data-cap="Goods &middot; cartons unloaded at the dock"><img src="assets/clips/01-dock-cartons.webp" width="960" height="540" alt="" fetchpriority="high" decoding="async"><video muted loop playsinline preload="none" data-src="assets/clips/01-dock-cartons.mp4" width="960" height="540" aria-hidden="true" tabindex="-1"></video></div>
+          <div class="hs" data-cap="Production &middot; bottles at the capping machine"><img src="assets/clips/02-bottle-caps.webp" width="960" height="540" alt="" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="assets/clips/02-bottle-caps.mp4" width="960" height="540" aria-hidden="true" tabindex="-1"></video></div>
+          <div class="hs" data-cap="Structures &middot; a bolted steel joint"><img src="assets/clips/03-rusted-bolts.webp" width="960" height="540" alt="" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="assets/clips/03-rusted-bolts.mp4" width="960" height="540" aria-hidden="true" tabindex="-1"></video></div>
         </div>
-        <p class="cap-foot">Same 40-image recipe in all three. What changes the score is <strong>how big the object is in the frame</strong>, not what the camera was bolted to. So tell us the camera and the standoff distance and we will tell you where you will land before you buy.</p>
-      </div>
-    </div>
+        <figcaption class="mon-cap"><span class="mon-chip"><span class="mon-rec" aria-hidden="true"></span><b id="hero-cap-t">Goods &middot; cartons unloaded at the dock</b></span><span class="mon-chip">Illustration</span></figcaption>
+        <div class="mon-ctl"><span class="hv-dots" id="hero-dots"></span><button class="clip-pp" id="hero-pp" type="button" aria-label="Pause the footage" aria-pressed="false"><svg class="i-pause" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1h2.6v8H1.5zM5.9 1h2.6v8H5.9z"/></svg><svg class="i-play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg></button></div>
+      </figure>
 
-    <div class="proof-row"><span id="defects"></span>
-      <div class="proof-head">
-        <span class="proof-num">Defects</span>
-        <p class="sec-lede">Finding the asset is the easy half; the value is in the damage: rare, subjective, and expensive for an expert to box. <strong>Same recipe, unchanged.</strong></p>
+      <div class="toast" role="img" aria-label="Illustration of three check results, each with a next step: a camera count of 48 against a dispatch slip of 50, one cap missing out of 24, and one rusted bolt out of 8 on a steel joint">
+        <span class="toast-k">Illustration</span>
+        <div class="rc-stack" id="hero-rc">
+          <div class="rc is-on"><span class="toast-fig"><b>48</b><i aria-hidden="true">&ne;</i><b class="warn">50</b></span><span class="toast-t"><b>Camera count against the dispatch slip</b>Next step: recount before the gate pass</span></div>
+          <div class="rc"><span class="toast-fig"><b class="warn">23</b><i aria-hidden="true">of</i><b>24</b></span><span class="toast-t"><b>Caps in place on the tray: one is missing</b>Next step: hold the lot for a quality look</span></div>
+          <div class="rc"><span class="toast-fig"><b class="warn">7</b><i aria-hidden="true">of</i><b>8</b></span><span class="toast-t"><b>Sound bolts on the joint: one is rusted</b>Next step: open a re-inspect ticket</span></div>
+        </div>
       </div>
-      <div class="dom-grid">
-            <figure class="dom-card">
-        <img src="assets/defects/corrosion-bi3q3.jpg" alt="Civil / Bridges defect detection, real output from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Civil / Bridges</span>
-          <span class="dom-meta">Structural cracking · <code>crack</code></span>
-          <span class="dom-score">79%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/defects/leaf-disease-nsdsr.jpg" alt="Agriculture defect detection, real output from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Agriculture</span>
-          <span class="dom-meta">Crop mildew · <code>mildew</code></span>
-          <span class="dom-score">80%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/defects/cable-damage.jpg" alt="Industrial defect detection, real output from a 40-label VisorVolt model" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Industrial</span>
-          <span class="dom-meta">Cable break · <code>break</code></span>
-          <span class="dom-score">60%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
-      <figure class="dom-card">
-        <img src="assets/defects/pcb-open.jpg" alt="Electronics manufacturing, open-circuit defects detected on a held-out inspection frame" loading="lazy" width="640" height="640">
-        <figcaption>
-          <span class="dom-name">Electronics Mfg</span>
-          <span class="dom-meta">PCB inspection &middot; <code>open</code></span>
-          <span class="dom-score">96%<em>of a hand-labeled model</em></span>
-        </figcaption>
-      </figure>
     </div>
-    
-      <p class="dom-foot">Four industries, one system, nothing rebuilt between them. <strong>The cable break at 60% is the weakest and it is here on purpose</strong>. Thin, low-contrast damage on a busy background is the hardest thing we do, and you should see it before you buy.</p>
-    </div>
+  </div>
+
+  <div class="wrap">
+    <ul class="hero-facts">
+      <li><b>Days, not months</b><span>Our engineer does the setup.</span></li>
+      <li><b>1% away from a person&rsquo;s count</b><span>Cartons, at a customer in production.</span></li>
+      <li><b>No internet needed</b><span>Your video stays on site.</span></li>
+      <li><b>Self-improving</b><span>It keeps getting better after go-live.</span></li>
+    </ul>
   </div>
 </section>
 
+<!-- 2 LIVE PROOF: the customer result right under the hero, the partners as a small strip -->
 <!-- BUILD:LIVE -->
-<section class="live-band" id="live" aria-labelledby="live-h">
-  <div class="section-inner">
-    <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>// Live in production</div>
-    <h2 id="live-h">At Healthfields, it counts<br><em>on cameras they already had.</em></h2>
-    <p class="section-sub">Cartons counted at dispatch and on the packing line, on site with no internet, and written into their warehouse system. Measured on days the models never saw.</p>
-    <div class="tiles"><div class="tile"><div class="tile-fig">&minus;1%</div><div class="tile-label">Cartons, held-out day</div><p class="tile-def">102 counted against 103 by a person counting each carton, on a day the model never saw.</p></div><div class="tile"><div class="tile-fig">7/7</div><div class="tile-label">Packing counts exact</div><p class="tile-def">Exact on 7 of 7 hand-counted windows at the carton sealer, which handles about 450 items a day.</p></div><div class="tile"><div class="tile-fig">100%</div><div class="tile-label">Truck arrivals caught</div><p class="tile-def">The bay trigger caught every truck arrival in the test. It was trained from about 40 frames.</p></div></div>
-    <p class="live-foot"><a href="case-studies/healthfields/" class="btn-outline">Read the live case study &rarr;</a>
-      <span class="live-upd">Last updated <time datetime="2026-10-26">26 October 2026</time></span></p>
+<section class="sec live-band" id="live" aria-labelledby="live-h">
+  <div class="wrap">
+    <div class="lv-grid">
+      <div class="lv-copy">
+        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Live in production</p>
+        <h2 id="live-h">At Healthfields, it runs on cameras they already had.</h2>
+        <p class="section-sub">A food manufacturer. Cartons counted, truck arrivals caught, on site with no internet. Measured on days the system had never seen.</p>
+        <p class="live-foot"><a href="case-studies/healthfields/" class="btn-outline">Read the live case study &rarr;</a>
+          <span class="live-upd">Last updated <time datetime="2026-10-26">26 October 2026</time></span></p>
+      </div>
+      <figure class="lv-shot">
+        <picture><source type="image/webp" srcset="assets/case-studies/healthfields/packline-640.webp 640w, assets/case-studies/healthfields/packline-1280.webp 1280w" sizes="(max-width: 900px) 100vw, 600px"><img src="assets/case-studies/healthfields/packline-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The packing line at Healthfields: a carton on the wrapping turntable is found by VisorVolt software and counted. Faces are blurred."></picture>
+        <figcaption><span class="logo-plate logo-plate--hf"><picture><source type="image/webp" srcset="assets/case-studies/healthfields/healthfields-logo-240.webp 240w, assets/case-studies/healthfields/healthfields-logo-480.webp 480w" sizes="118px"><img src="assets/case-studies/healthfields/healthfields-logo-480.jpg" srcset="assets/case-studies/healthfields/healthfields-logo-240.jpg 240w, assets/case-studies/healthfields/healthfields-logo-480.jpg 480w" sizes="118px" width="118" height="68" alt="Healthfields"></picture></span><span>Packing line: every carton on the wrapping turntable is found and counted.</span></figcaption>
+      </figure>
+    </div>
+    <div class="tiles"><div class="tile"><div class="tile-fig">99%</div><div class="tile-label">Accurate on cartons</div><p class="tile-def">102 against a person&rsquo;s 103, on a day the model never saw.</p></div><div class="tile"><div class="tile-fig">7/7</div><div class="tile-label">Packing counts exact</div><p class="tile-def">Exact on 7 of 7 hand-counted windows at the carton sealer.</p></div><div class="tile"><div class="tile-fig">100%</div><div class="tile-label">Truck arrivals caught</div><p class="tile-def">Every truck arrival in the test caught.</p></div></div>
+    <div class="ps"><span class="ps-h">Partners</span><a class="ps-item" href="partners/prolifics/"><img class="ps-logo" src="assets/partners/prolifics-wordmark.png" alt="Prolifics" width="214" height="32"><span>Systems integrator partner</span></a><a class="ps-item" href="partners/zebra/"><img class="ps-logo ps-logo--zebra" src="assets/partners/zebra-logo-black.svg" alt="Zebra Technologies" width="150" height="46"><span>Registered ISV</span></a></div>
   </div>
 </section>
 <!-- /BUILD:LIVE -->
 
-<section class="problem-bg" id="downstream">
-  <div class="section-inner">
-    <div class="eyebrow reveal">// What It Does</div>
-    <h2 class="reveal">Detection is the input.<br><em>The output is a decision.</em></h2>
-    <p class="section-sub reveal">A box on an image is not a business outcome. Every detection leaves as a structured record (what it is, where, how confident) in open formats your systems already read.</p>
+<!-- 3 WHAT IT CHECKS: the list and the industry footage read as one component -->
+<section class="sec sec--alt" id="checks" aria-labelledby="checks-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">What it checks</p>
+      <h2 id="checks-h">If your people check it by eye, your cameras can learn it.</h2></div>
+      <p class="section-sub">Six kinds of check, each set up for your site. Not a fixed menu.</p>
+    </div>
+    <div class="ck">
+      <ul class="checklist">
+        <li><span class="ck-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 21V10h15v11M18 14h6l5 4v3h-11M8 24.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM23 24.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg></span><h3>Arrival</h3><p>Did the truck arrive? Is someone at the station?</p><span class="status"><span class="live-dot" aria-hidden="true"></span>Live in production</span></li>
+        <li><span class="ck-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 22h24M7 22V12h7v10M17 22v-6h7v6M6 7h16m0 0l-3.5-3M22 7l-3.5 3"/></svg></span><h3>Count over a shift</h3><p>How many were packed, loaded or received?</p><span class="status"><span class="live-dot" aria-hidden="true"></span>Live in production</span></li>
+        <li><span class="ck-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 6h10v9H4zM18 6h10v9H18zM4 19h10v9H4zM18 19h10v9H18z"/></svg></span><h3>Count right now</h3><p>How many are on the shelf?</p></li>
+        <li><span class="ck-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="14" cy="14" r="8"/><path d="M20 20l8 8"/></svg></span><h3>Find</h3><p>Is the part there? Is there a defect?</p></li>
+        <li><span class="ck-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4l10 4v8c0 6-4.5 10-10 12C10.5 26 6 22 6 16V8zM11.5 16l3.5 3.5 6-7"/></svg></span><h3>Condition</h3><p>In spec, or not? Sealed or open? Rusted?</p></li>
+        <li><span class="ck-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 4h12l6 6v18H8zM20 4v6h6M12 16h10M12 20h10M12 24h6"/></svg></span><h3>Read</h3><p>What does the paperwork say?</p></li>
+      </ul>
+      <div class="ck-vis">
+        <p class="ind-h">One platform. Any industry.</p>
+<!-- BUILD:INDCLIPS -->
+<ul class="ind-clips"><li><figure class="clip clip--sm" data-clip><div class="clip-f"><img src="assets/clips/09-snack-packets.webp" width="640" height="360" alt="Illustration: packets of snacks move along a white conveyor in two rows, and one packet is crumpled and out of line" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="assets/clips/09-snack-packets.mp4" width="640" height="360" aria-hidden="true" tabindex="-1"></video><button class="clip-pp" type="button" aria-label="Pause the footage" aria-pressed="false"><svg class="i-pause" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1h2.6v8H1.5zM5.9 1h2.6v8H5.9z"/></svg><svg class="i-play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg></button></div><figcaption><span><b>Food and consumer goods</b> Is every packet sealed and in line?</span><span class="tag-illus">Illustration</span></figcaption></figure></li><li><figure class="clip clip--sm" data-clip><div class="clip-f"><img src="assets/clips/10-tablet-blisters.webp" width="640" height="360" alt="Illustration: blister packs of white tablets move along a packing line, and one pocket is empty" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="assets/clips/10-tablet-blisters.mp4" width="640" height="360" aria-hidden="true" tabindex="-1"></video><button class="clip-pp" type="button" aria-label="Pause the footage" aria-pressed="false"><svg class="i-pause" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1h2.6v8H1.5zM5.9 1h2.6v8H5.9z"/></svg><svg class="i-play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg></button></div><figcaption><span><b>Pharma</b> Is every pocket filled?</span><span class="tag-illus">Illustration</span></figcaption></figure></li><li><figure class="clip clip--sm" data-clip><div class="clip-f"><img src="assets/clips/08-yarn-spools.webp" width="640" height="360" alt="Illustration: a worker beside rows of coloured yarn spools places finished spools into a carton" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="assets/clips/08-yarn-spools.mp4" width="640" height="360" aria-hidden="true" tabindex="-1"></video><button class="clip-pp" type="button" aria-label="Pause the footage" aria-pressed="false"><svg class="i-pause" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1h2.6v8H1.5zM5.9 1h2.6v8H5.9z"/></svg><svg class="i-play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg></button></div><figcaption><span><b>Textiles</b> How many spools went in the carton?</span><span class="tag-illus">Illustration</span></figcaption></figure></li><li><figure class="clip clip--sm" data-clip><div class="clip-f"><img src="assets/clips/07-truck-gate.webp" width="640" height="360" alt="Illustration: a goods truck drives through a lifted barrier at a factory gate while a guard waves it in" loading="lazy" decoding="async"><video muted loop playsinline preload="none" data-src="assets/clips/07-truck-gate.mp4" width="640" height="360" aria-hidden="true" tabindex="-1"></video><button class="clip-pp" type="button" aria-label="Pause the footage" aria-pressed="false"><svg class="i-pause" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1h2.6v8H1.5zM5.9 1h2.6v8H5.9z"/></svg><svg class="i-play" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg></button></div><figcaption><span><b>Logistics</b> Which trucks came through the gate?</span><span class="tag-illus">Illustration</span></figcaption></figure></li></ul>
+<!-- /BUILD:INDCLIPS -->
+        <ul class="ind-list">
+          <li>Manufacturing</li><li>Automotive parts</li><li>Telecom towers</li><li>Retail</li><li>Construction</li>
+        </ul>
+      </div>
+    </div>
 
+    <!-- WHAT YOU USE IT FOR: the business outcomes of the checks (Umang 22 Dec) -->
+    <div class="uses-wrap">
+      <h3 class="uses-h">What you use it for <span>Every check keeps the clip, so every answer comes with proof.</span></h3>
+      <ul class="uses">
+        <li><span class="uses-k">01</span><h4>Settle disputes</h4><p>A supplier says 50 cartons, you counted 48. Show the clip of each one.</p></li>
+        <li><span class="uses-k">02</span><h4>Dispatch record</h4><p>Every truck and every carton loaded, with the time and the video.</p></li>
+        <li><span class="uses-k">03</span><h4>Quality control</h4><p>Catch the missing cap, the open seal or the damaged box before it ships.</p></li>
+        <li><span class="uses-k">04</span><h4>Efficiency</h4><p>Cartons packed per hour, time at the dock, truck turnaround. Measured, not guessed.</p></li>
+        <li><span class="uses-k">05</span><h4>Visual proof</h4><p>Find the clip for any count or check, for audits, customers and your own team.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-    <figure class="recfig reveal">
-      <svg viewBox="0 0 1080 300" role="img" aria-label="From a detection to a record to the system that acts on it" aria-describedby="recdesc" class="recsvg">
-        <desc id="recdesc">A detected pallet in a frame becomes a structured record carrying its class, count, confidence, location and timestamp, which is written into an inventory system, a work order and a compliance log.</desc>
-        <defs>
-          <marker id="rar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M0 0 L10 5 L0 10 z" fill="#D49040"/>
-          </marker>
-          <radialGradient id="rgTeal"><stop offset="0%" stop-color="#28C8B4" stop-opacity=".16"/><stop offset="100%" stop-color="#28C8B4" stop-opacity="0"/></radialGradient>
-          <radialGradient id="rgOrange"><stop offset="0%" stop-color="#D49040" stop-opacity=".20"/><stop offset="100%" stop-color="#D49040" stop-opacity="0"/></radialGradient>
-          <radialGradient id="rgSlate"><stop offset="0%" stop-color="#8AAAC2" stop-opacity=".14"/><stop offset="100%" stop-color="#8AAAC2" stop-opacity="0"/></radialGradient>
-          <linearGradient id="rgWire" x1="0" x2="1"><stop offset="0%" stop-color="#D49040" stop-opacity=".15"/><stop offset="50%" stop-color="#D49040" stop-opacity=".55"/><stop offset="100%" stop-color="#D49040" stop-opacity=".15"/></linearGradient>
-        </defs>
+<!-- 4 PRODUCT: one console, with the next-step review folded into it -->
+<!-- Only what runs today is said in the present tense. What is still being built is named in the "In development" line. -->
+<section class="sec" id="product" aria-labelledby="prod-h">
+  <!-- Old links to the separate next-step section land here. -->
+  <span id="next-step" class="anchor"></span><span id="downstream" class="anchor"></span>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">A product, not a project</p>
+      <h2 id="prod-h">You buy a product. <em class="mark">Not a consulting project.</em></h2></div>
+      <p class="section-sub">VisorVolt is one software platform, the same at every site. <strong>Our engineer&rsquo;s job is to get your site onto it,</strong> not to build you something new.</p>
+    </div>
 
-        <!-- ambient glows -->
-        <circle cx="112" cy="140" r="132" fill="url(#rgTeal)"/>
-        <circle cx="452" cy="140" r="168" fill="url(#rgOrange)"/>
-        <circle cx="822" cy="140" r="150" fill="url(#rgSlate)"/>
-
-        <g font-family="DM Mono, monospace">
-
-          <!-- 01 · detection -->
-          <text x="16" y="34" fill="#28C8B4" font-size="10" letter-spacing="2.2">01</text>
-          <text x="40" y="34" fill="#5A6B85" font-size="10" letter-spacing="2.2">DETECTION</text>
-          <rect x="16" y="50" width="192" height="150" rx="9" fill="rgba(140,180,210,.05)" stroke="rgba(140,180,210,.26)" stroke-width="1.2"/>
-          <g class="rec-box rb1">
-            <rect x="42" y="122" width="64" height="34" rx="2" fill="rgba(40,200,180,.10)" stroke="#28C8B4" stroke-width="2"/>
-            <text x="42" y="116" fill="#28C8B4" font-size="9">1</text>
-          </g>
-          <g class="rec-box rb2">
-            <rect x="116" y="114" width="72" height="42" rx="2" fill="rgba(40,200,180,.10)" stroke="#28C8B4" stroke-width="2"/>
-            <text x="116" y="108" fill="#28C8B4" font-size="9">2</text>
-          </g>
-          <text x="112" y="186" text-anchor="middle" fill="#5A6B85" font-size="9.5">one frame, your camera</text>
-          <line x1="216" y1="125" x2="256" y2="125" stroke="url(#rgWire)" stroke-width="1.8" marker-end="url(#rar)"/>
-
-          <!-- 02 · record -->
-          <text x="266" y="34" fill="#D49040" font-size="10" letter-spacing="2.2">02</text>
-          <text x="290" y="34" fill="#D49040" font-size="10" letter-spacing="2.2">STRUCTURED RECORD</text>
-          <rect class="rec-card" x="266" y="50" width="376" height="150" rx="9" fill="rgba(212,144,64,.07)" stroke="#D49040" stroke-width="1.4"/>
-          <g class="rec-row rr1"><text x="288" y="80" fill="#5A6B85" font-size="11">class</text><text x="400" y="80" fill="#EEF2F8" font-size="11">pallet</text></g>
-          <g class="rec-row rr2"><text x="288" y="104" fill="#5A6B85" font-size="11">count</text><text x="400" y="104" fill="#EEF2F8" font-size="11">7</text></g>
-          <g class="rec-row rr3"><text x="288" y="128" fill="#5A6B85" font-size="11">confidence</text><text x="400" y="128" fill="#EEF2F8" font-size="11">0.94</text></g>
-          <g class="rec-row rr4"><text x="288" y="152" fill="#5A6B85" font-size="11">location</text><text x="400" y="152" fill="#EEF2F8" font-size="11">aisle 3 &#183; bay 12</text></g>
-          <g class="rec-row rr5"><text x="288" y="176" fill="#5A6B85" font-size="11">captured</text><text x="400" y="176" fill="#EEF2F8" font-size="11">04:18</text></g>
-          <line x1="650" y1="125" x2="690" y2="125" stroke="url(#rgWire)" stroke-width="1.8" marker-end="url(#rar)"/>
-
-          <!-- packets, under the labels -->
-          <g class="rec-dot d-a"><circle r="11" fill="#28C8B4" opacity=".16"/><circle r="5.5" fill="#28C8B4" opacity=".38"/><circle r="3.2" fill="#8FF0E2"/></g>
-          <g class="rec-dot d-a2"><circle r="11" fill="#28C8B4" opacity=".16"/><circle r="5.5" fill="#28C8B4" opacity=".38"/><circle r="3.2" fill="#8FF0E2"/></g>
-          <g class="rec-dot d-b"><circle r="11" fill="#D49040" opacity=".16"/><circle r="5.5" fill="#D49040" opacity=".38"/><circle r="3.2" fill="#F5C98A"/></g>
-          <g class="rec-out o1"><circle r="10" fill="#D49040" opacity=".14"/><circle r="3" fill="#F5C98A"/></g>
-          <g class="rec-out o2"><circle r="10" fill="#D49040" opacity=".14"/><circle r="3" fill="#F5C98A"/></g>
-          <g class="rec-out o3"><circle r="10" fill="#D49040" opacity=".14"/><circle r="3" fill="#F5C98A"/></g>
-
-          <!-- 03 · destinations -->
-          <text x="700" y="34" fill="#8AAAC2" font-size="10" letter-spacing="2.2">03</text>
-          <text x="724" y="34" fill="#5A6B85" font-size="10" letter-spacing="2.2">YOUR SYSTEMS</text>
-          <g class="rec-dest rec-d1">
-            <rect x="700" y="50" width="248" height="42" rx="7" fill="rgba(255,255,255,.045)" stroke="rgba(140,180,210,.30)"/>
-            <rect class="rec-hl" x="700" y="50" width="248" height="42" rx="7" fill="rgba(212,144,64,.09)" stroke="#D49040" stroke-width="1.5"/>
-            <circle cx="722" cy="71" r="3.5" fill="#28C8B4"/>
-            <text x="740" y="75" fill="#EEF2F8" font-size="12">Inventory system</text>
-          </g>
-          <g class="rec-dest rec-d2">
-            <rect x="700" y="104" width="248" height="42" rx="7" fill="rgba(255,255,255,.045)" stroke="rgba(140,180,210,.30)"/>
-            <rect class="rec-hl" x="700" y="104" width="248" height="42" rx="7" fill="rgba(212,144,64,.09)" stroke="#D49040" stroke-width="1.5"/>
-            <circle cx="722" cy="125" r="3.5" fill="#D49040"/>
-            <text x="740" y="129" fill="#EEF2F8" font-size="12">Work order</text>
-          </g>
-          <g class="rec-dest rec-d3">
-            <rect x="700" y="158" width="248" height="42" rx="7" fill="rgba(255,255,255,.045)" stroke="rgba(140,180,210,.30)"/>
-            <rect class="rec-hl" x="700" y="158" width="248" height="42" rx="7" fill="rgba(212,144,64,.09)" stroke="#D49040" stroke-width="1.5"/>
-            <circle cx="722" cy="179" r="3.5" fill="#8AAAC2"/>
-            <text x="740" y="183" fill="#EEF2F8" font-size="12">Compliance log</text>
-          </g>
-          <!-- fan-out from the second arrow into each destination -->
-          <path d="M690 125 L700 125" stroke="rgba(212,144,64,.5)" stroke-width="1.4"/>
-          <path class="rec-fan rf1" d="M690 125 Q698 125 698 96 Q698 71 700 71" fill="none" stroke="#D49040" stroke-width="1.2" stroke-dasharray="3 3"/>
-          <path class="rec-fan rf3" d="M690 125 Q698 125 698 154 Q698 179 700 179" fill="none" stroke="#D49040" stroke-width="1.2" stroke-dasharray="3 3"/>
-
-          <text x="700" y="226" fill="#5A6B85" font-size="9.5">open formats &#183; no new platform to adopt</text>
-          <text x="16" y="262" fill="#3E4A5E" font-size="9.5">Same record, whatever the object &#183; a pallet &#183; a cracked insulator &#183; a sack &#183; a solder bridge</text>
-
-          <!-- travelling packets -->
-
-        </g>
-      </svg>
+    <figure class="con">
+      <div class="con-bar"><b>VisorVolt console</b><span class="tag-illus">Illustration &middot; example screen</span></div>
+      <div class="con-body" role="img" aria-label="Illustration of the VisorVolt console. On the left, three sites. In the middle, a Today inbox with three checks waiting for a person. On the right, an open review card: camera count 48 against dispatch slip 50, clip attached, a proposed next step to recount before the gate pass, and Approve, Edit and Reject buttons.">
+        <div class="con-rail">
+          <div class="con-nav"><span class="is-cur">Today<i>3</i></span><span>Checks</span><span>Sites</span><span>Records<em class="con-pin">4</em></span></div>
+          <span class="con-k">Sites</span>
+          <div class="con-sites"><span><span class="live-dot" aria-hidden="true"></span>Plant 1</span><span><span class="live-dot" aria-hidden="true"></span>Plant 2</span><span><span class="live-dot" aria-hidden="true"></span>Warehouse</span></div>
+        </div>
+        <div class="con-inbox">
+          <div class="con-h"><b>Today</b><span>3 need a person</span></div>
+          <div class="con-row is-open"><span class="con-kind">Count</span><b>Cartons loaded at dispatch</b><span class="con-val">48 &ne; 50</span></div>
+          <div class="con-row"><span class="con-kind">Quality</span><b>Caps in place on the tray</b><span class="con-val">23 of 24</span></div>
+          <div class="con-row"><span class="con-kind">Inspection</span><b>Bolts on the joint</b><span class="con-val">7 of 8</span></div>
+          <div class="con-row con-row--ok"><span class="con-kind">Count</span><b>Pallets put away</b><span class="con-val">64 = 64</span></div>
+          <div class="con-row con-row--ok"><span class="con-kind">Arrival</span><b>Truck at the bay</b><span class="con-val">On time</span></div>
+        </div>
+        <div class="con-card">
+          <div class="cc-top"><span class="cc-k">Review &middot; count</span><span class="cc-clip"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>Clip attached</span></div>
+          <div class="con-title">Cartons loaded at dispatch</div>
+          <div class="con-clip"><img src="assets/clips/01-dock-cartons.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+          <div class="con-nums"><em class="con-pin">1</em><div><span class="cc-k">Camera count</span><span class="con-v">48</span></div><span class="con-ne" aria-hidden="true">&ne;</span><div><span class="cc-k">Dispatch slip</span><span class="con-v con-v--warn">50</span></div></div>
+          <div class="con-next"><span class="cc-k"><em class="con-pin">2</em>Proposed next step</span><span>Recount before the gate pass</span></div>
+          <div class="con-foot"><em class="con-pin">3</em><span class="cc-btn cc-btn--ok"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Approve</span><span class="cc-btn">Edit</span><span class="cc-btn">Reject</span></div>
+        </div>
+      </div>
+      <figcaption class="con-cap">
+        <p class="con-lead">Every check ends in a next step your team approves, with the clip attached.</p>
+        <ol class="con-steps">
+          <li><span class="con-pin">1</span><span><b>Mismatch found.</b> <span>The camera and the record disagree.</span></span></li>
+          <li><span class="con-pin">2</span><span><b>Next step proposed.</b> <span>One clear step, with the clip.</span></span></li>
+          <li><span class="con-pin">3</span><span><b>Your person approves.</b> <span>Approve, edit or reject. Nothing acts on its own.</span></span></li>
+          <li><span class="con-pin">4</span><span><b>Logged.</b> <span>The reason and the outcome are kept.</span></span></li>
+        </ol>
+      </figcaption>
     </figure>
 
-    <div class="use-grid reveal">
-      <div class="use-card">
-        <div class="use-kicker">// Count</div>
-        <h3 class="use-title">Inventory, from footage you already capture</h3>
-        <p class="use-body">Stock counted per frame, per aisle, per bay. On a fixed camera, averaging a handful of frames cuts count error to <strong>11&ndash;13%</strong>, without touching the detector.</p>
-        <div class="use-shot"><img src="assets/warehouse/hero-pallets.jpg" alt="Warehouse pallets detected and numbered" loading="lazy" width="1400" height="788"></div>
-      </div>
-      <div class="use-card">
-        <div class="use-kicker">// Flag</div>
-        <h3 class="use-title">Defects surfaced at a threshold you set</h3>
-        <p class="use-body">One dial, three modes: cast a <strong>wide net</strong> for review, run <strong>balanced</strong>, or flag only what it is <strong>certain</strong> of. You choose where the false-alarm cost sits, not us.</p>
-        <div class="use-shot"><img src="assets/defects/wind-corrosion.jpg" alt="Blade corrosion detected on a wind turbine" loading="lazy" width="900" height="900"></div>
-      </div>
-      <div class="use-card">
-        <div class="use-kicker">// Export</div>
-        <h3 class="use-title">Into the system that acts on it</h3>
-        <p class="use-body">Boxes, counts, classes and confidences in open, standard formats: inventory systems, work orders, GIS, compliance logs. Nothing has to move to a new platform.</p>
-        <div class="use-code" aria-label="Example of an exported detection record">
-<span class="cd-p">{</span>
-  <span class="cd-k">"class"</span>: <span class="cd-s">"pallet"</span>,
-  <span class="cd-k">"count"</span>: <span class="cd-n">7</span>,
-  <span class="cd-k">"confidence"</span>: <span class="cd-n">0.94</span>,
-  <span class="cd-k">"bbox"</span>: [<span class="cd-n">412</span>,<span class="cd-n">688</span>,<span class="cd-n">203</span>,<span class="cd-n">96</span>],
-  <span class="cd-k">"site"</span>: <span class="cd-s">"aisle 3 / bay 12"</span>,
-  <span class="cd-k">"captured"</span>: <span class="cd-s">"2026-09-07T04:18Z"</span>
-<span class="cd-p">}</span>
-        </div>
-      </div>
+    <div class="prod-end">
+      <p class="prod-note"><b>Live today:</b> count checks in production at a customer, running on site with no internet, with every mismatch going to a person with the clip. <b>In development:</b> the full check catalogue, the next step on every review card, and learning from your team&rsquo;s reviews.</p>
+      <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="btn-primary">Start with one check &rarr;</a>
     </div>
   </div>
 </section>
 
-<section class="why-bg" id="platform">
-  <div class="section-inner">
-    <div class="eyebrow reveal">// How It Works</div>
-    <h2 class="reveal">From raw imagery<br>to <em>operational intelligence.</em></h2>
-    <p class="section-sub reveal">Three phases, one loop. An agent runs it end to end, on your hardware or in your own cloud. We stand it up with you; after that it is <em>yours</em> to run.</p>
-
-    <figure class="howfig reveal">
-      <svg viewBox="0 0 1080 262" role="img" aria-label="How VisorVolt works" aria-describedby="howdesc" class="howsvg">
-        <desc id="howdesc">Forty labelled images per site produce a detector. The system then labels the rest of your imagery itself, verifies each label, retrains, and the deployed detector feeds the loop, so accuracy climbs after deployment.</desc>
-        <defs>
-          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M0 0 L10 5 L0 10 z" fill="#D49040"/>
-          </marker>
-          <marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M0 0 L10 5 L0 10 z" fill="#8AAAC2"/>
-          </marker>
-          <radialGradient id="fwSeed"><stop offset="0%" stop-color="#D49040" stop-opacity=".22"/><stop offset="100%" stop-color="#D49040" stop-opacity="0"/></radialGradient>
-          <radialGradient id="fwLoop"><stop offset="0%" stop-color="#8AAAC2" stop-opacity=".13"/><stop offset="100%" stop-color="#8AAAC2" stop-opacity="0"/></radialGradient>
-          <radialGradient id="fwLive"><stop offset="0%" stop-color="#28C8B4" stop-opacity=".18"/><stop offset="100%" stop-color="#28C8B4" stop-opacity="0"/></radialGradient>
-        </defs>
-
-        <circle cx="96" cy="108" r="120" fill="url(#fwSeed)"/>
-        <circle cx="442" cy="112" r="215" fill="url(#fwLoop)"/>
-        <circle cx="788" cy="108" r="128" fill="url(#fwLive)"/>
-
-        <g font-family="DM Mono, monospace">
-
-          <!-- seed: 40 labelled images -->
-          <g class="fw-seed">
-            <rect x="8" y="60" width="176" height="96" rx="9" fill="rgba(212,144,64,.10)" stroke="#D49040" stroke-width="1.4"/>
-            <text x="96" y="96" text-anchor="middle" fill="#D49040" font-size="30" font-weight="700">40</text>
-            <text x="96" y="118" text-anchor="middle" fill="#EEF2F8" font-size="13" textLength="112" lengthAdjust="spacingAndGlyphs">labelled images</text>
-            <text x="96" y="136" text-anchor="middle" fill="#7A8BA5" font-size="10.5" textLength="162" lengthAdjust="spacingAndGlyphs">once, per site &#183; we choose which</text>
-          </g>
-          <text x="96" y="42" text-anchor="middle" fill="#7A8BA5" font-size="9.5" letter-spacing="1.6" textLength="120" lengthAdjust="spacingAndGlyphs">YOU DO THIS ONCE</text>
-          <line x1="192" y1="108" x2="232" y2="108" stroke="#D49040" stroke-width="1.6" marker-end="url(#ar)"/>
-
-          <!-- the loop -->
-          <rect class="fw-ring" x="240" y="34" width="404" height="148" rx="9" fill="rgba(140,180,210,.06)" stroke="rgba(140,180,210,.30)" stroke-width="1.2" stroke-dasharray="4 4"/>
-          <text x="442" y="26" text-anchor="middle" fill="#8AAAC2" font-size="10.5" letter-spacing="1.6" textLength="300" lengthAdjust="spacingAndGlyphs">THE FLYWHEEL &#183; RUNS ON YOUR HARDWARE</text>
-
-          <!-- packets going round the loop, under the labels -->
-          <g class="fw-dot p1"><circle r="12" fill="#D49040" opacity=".16"/><circle r="6" fill="#D49040" opacity=".38"/><circle r="3.4" fill="#F5C98A"/></g>
-          <g class="fw-dot p2"><circle r="12" fill="#D49040" opacity=".16"/><circle r="6" fill="#D49040" opacity=".38"/><circle r="3.4" fill="#F5C98A"/></g>
-
-
-          <g class="fw-stage fw-s1">
-            <rect x="258" y="66" width="112" height="84" rx="7" fill="rgba(255,255,255,.05)" stroke="rgba(140,180,210,.28)"/>
-            <rect class="fw-hl" x="258" y="66" width="112" height="84" rx="7" fill="rgba(212,144,64,.10)" stroke="#D49040" stroke-width="1.6"/>
-            <circle cx="272" cy="80" r="3.2" fill="#28C8B4"/>
-            <text x="314" y="102" text-anchor="middle" fill="#EEF2F8" font-size="12.5">Auto-label</text>
-            <text x="314" y="120" text-anchor="middle" fill="#7A8BA5" font-size="10" textLength="82" lengthAdjust="spacingAndGlyphs">your unlabeled</text>
-            <text x="314" y="134" text-anchor="middle" fill="#7A8BA5" font-size="10">imagery</text>
-          </g>
-          <line x1="378" y1="108" x2="404" y2="108" stroke="#8AAAC2" stroke-width="1.4" marker-end="url(#arS)"/>
-          <g class="fw-stage fw-s2">
-            <rect x="412" y="66" width="112" height="84" rx="7" fill="rgba(255,255,255,.05)" stroke="rgba(140,180,210,.28)"/>
-            <rect class="fw-hl" x="412" y="66" width="112" height="84" rx="7" fill="rgba(212,144,64,.10)" stroke="#D49040" stroke-width="1.6"/>
-            <circle cx="426" cy="80" r="3.2" fill="#D49040"/>
-            <text x="468" y="102" text-anchor="middle" fill="#EEF2F8" font-size="12.5">Verify</text>
-            <text x="468" y="120" text-anchor="middle" fill="#7A8BA5" font-size="10" textLength="82" lengthAdjust="spacingAndGlyphs">keep the good,</text>
-            <text x="468" y="134" text-anchor="middle" fill="#7A8BA5" font-size="10" textLength="76" lengthAdjust="spacingAndGlyphs">drop the rest</text>
-          </g>
-          <line x1="532" y1="108" x2="558" y2="108" stroke="#8AAAC2" stroke-width="1.4" marker-end="url(#arS)"/>
-          <g class="fw-stage fw-s3">
-            <rect x="566" y="66" width="62" height="84" rx="7" fill="rgba(255,255,255,.05)" stroke="rgba(140,180,210,.28)"/>
-            <rect class="fw-hl" x="566" y="66" width="62" height="84" rx="7" fill="rgba(212,144,64,.10)" stroke="#D49040" stroke-width="1.6"/>
-            <circle cx="578" cy="80" r="3.2" fill="#8AAAC2"/>
-            <text x="597" y="107" text-anchor="middle" fill="#EEF2F8" font-size="12.5">Train</text>
-            <text x="597" y="125" text-anchor="middle" fill="#7A8BA5" font-size="10">detector</text>
-          </g>
-
-          <line x1="652" y1="108" x2="692" y2="108" stroke="#D49040" stroke-width="1.6" marker-end="url(#ar)"/>
-
-          <!-- deployed -->
-          <g class="fw-live">
-            <rect x="700" y="60" width="176" height="96" rx="9" fill="rgba(40,200,180,.07)" stroke="#28C8B4" stroke-width="1.4"/>
-            <text x="788" y="98" text-anchor="middle" fill="#EEF2F8" font-size="14" font-weight="700">Deployed</text>
-            <text x="788" y="118" text-anchor="middle" fill="#7A8BA5" font-size="10.5" textLength="118" lengthAdjust="spacingAndGlyphs">on your hardware,</text>
-            <text x="788" y="134" text-anchor="middle" fill="#7A8BA5" font-size="10.5" textLength="130" lengthAdjust="spacingAndGlyphs">inside your network</text>
-          </g>
-          <circle class="fw-pulse" cx="788" cy="108" r="52" fill="none" stroke="#28C8B4" stroke-width="1.2"/>
-
-          <!-- return leg -->
-          <path class="fw-return" d="M788 160 L788 214 Q788 224 778 224 L452 224 Q442 224 442 214 L442 190" fill="none" stroke="#D49040" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ar)"/>
-          <text x="616" y="248" text-anchor="middle" fill="#D49040" font-size="11">every new image you add feeds the loop, so accuracy climbs after deployment, not down</text>
-
-          <!-- self-improving agent, watching the loop -->
-          <g class="fw-agent">
-            <rect x="900" y="60" width="172" height="96" rx="9" fill="rgba(140,180,210,.06)" stroke="rgba(140,180,210,.30)" stroke-width="1.2"/>
-            <text x="986" y="94" text-anchor="middle" fill="#EEF2F8" font-size="13" font-weight="700">Self-improving</text>
-            <text x="986" y="114" text-anchor="middle" fill="#7A8BA5" font-size="10.5" textLength="148" lengthAdjust="spacingAndGlyphs">an agent watches results</text>
-            <text x="986" y="130" text-anchor="middle" fill="#7A8BA5" font-size="10.5" textLength="142" lengthAdjust="spacingAndGlyphs">and fixes model or data</text>
-          </g>
-          <path class="fw-watch" d="M884 108 L900 108" stroke="#8AAAC2" stroke-width="1.2" stroke-dasharray="3 3"/>
-
-          <!-- packets going round the loop -->
-
-        </g>
-      </svg>
-      <figcaption>40 images per site, once. Everything to the right of that runs on your hardware.</figcaption>
+<!-- BAND: where this is going. The full version is the Vision page. -->
+<!-- Founder, 22 Dec 2026: this band says "decision engine" and "labelled data" in so many words. The build check
+     allows the word "labelled" between the two VISION markers only (here and on the Vision page).
+     Only Today is sold. Nothing here says agents or robots use this data yet, or that anything decides on its own. -->
+<!-- VISION -->
+<section class="sec sec--band sec--horizon" id="vision" aria-labelledby="hz-h">
+  <span id="horizon" class="anchor"></span>
+  <div class="wrap vb">
+    <div class="vb-copy">
+      <p class="eyebrow">Where this is going</p>
+      <h2 id="hz-h">First your checks. Then your decision engine.</h2>
+      <p class="section-sub">Every check your team approves is kept. That record grows into two things: <strong>the engine your operations decide with,</strong> and <strong>trained, labelled data for your AI agents and robots.</strong></p>
+      <ul class="vb-two">
+        <li><b>Your decision engine</b><span class="tag-illus">In development</span></li>
+        <li><b>Data for your agents and robots</b><span class="tag-illus">Where we are heading</span></li>
+      </ul>
+      <p class="vb-note">Today is what we sell. No agent or robot uses this data today. <a class="text-link" href="vision/">The full vision &rarr;</a></p>
+    </div>
+<!-- BUILD:ENGINE -->
+<figure class="de">
+      <div class="de-head"><span class="tag-illus">Where we&rsquo;re heading</span><span class="tag-illus">Illustration</span></div>
+      <div class="de-flow" role="img" aria-label="Diagram of the decision engine, where we are heading. Four things go in: camera checks, your records, barcode and RFID scans, and your decision log. The decision engine matches the cameras to your records, spots the mismatch and learns from your team&rsquo;s approvals. One suggested decision comes out: re-inspect the lot, rust on 3 bolts. Your person approves, edits or rejects it.">
+        <div class="de-stage"><span class="de-k">What goes in</span><ul class="de-in"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10h14a2.5 2.5 0 012.5 2.5v7A2.5 2.5 0 0119 22H5a2.5 2.5 0 01-2.5-2.5v-7A2.5 2.5 0 015 10zM21.5 14l7-3.5v11l-7-3.5z"/><circle cx="8" cy="14.5" r="1.6"/></svg><b>Camera checks</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h12l6 6v18H8zM20 4v6h6M12 16h10M12 20h10M12 24h6"/></svg><b>Your records</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10V6h4M28 10V6h-4M4 22v4h4M28 22v4h-4M9 10v12M13 10v12M17 10v12M20 10v12M24 10v12"/></svg><b>Barcode and RFID scans</b></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20v22H6zM10 11l2.5 2.5L17 9M10 20l2.5 2.5L17 18M20 12h3M20 21h3"/></svg><b>Your decision log</b></li></ul></div>
+        <span class="de-arrow" aria-hidden="true"><i></i></span>
+        <div class="de-stage de-stage--core"><div class="de-core"><b>Decision engine</b><span>Match. Spot. Learn.</span></div></div>
+        <span class="de-arrow de-arrow--out" aria-hidden="true"><i></i></span>
+        <div class="de-stage"><span class="de-k">What it suggests</span>
+          <div class="de-card"><b>Re-inspect the lot</b><small>Rust on 3 bolts</small><span class="de-act"><i class="ok">Approve</i><i>Edit</i><i>Reject</i></span></div></div>
+      </div>
+      <figcaption><b>Everything you already know goes in. A suggested decision comes out.</b> Your person approves, edits or rejects it. Nothing acts on its own.</figcaption>
     </figure>
+<!-- /BUILD:ENGINE -->
+  </div>
+</section>
+<!-- /VISION -->
 
-    <div class="timeline reveal">
-      <div class="timeline-steps">
+<!-- 5 SETUP: one process, with the acceptance report as its outcome -->
+<section class="sec sec--alt" id="how" aria-labelledby="how-h">
+  <!-- Old links to #platform and #fast land on this section. -->
+  <span id="platform" class="anchor"></span><span id="fast" class="anchor"></span>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">How it works</p>
+      <h2 id="how-h">Set up for your site. Measured before it goes live.</h2></div>
+      <p class="section-sub">Our engineer sets your site up on our platform. No custom build, and no data project on your side. <strong>We stand it up. Then it runs without us.</strong></p>
+    </div>
 
-        <div class="timeline-step">
-          <div class="timeline-node">
-            <div class="tn-number">01</div>
-          </div>
-          <div class="timeline-content">
-            <div class="tc-phase">// Phase 01 · Days, not months</div>
-            <h3 class="tc-title">Asset Inventory</h3>
-            <p class="tc-desc">Upload imagery. Get a structured inventory of the classes you care about.</p>
-          </div>
+    <div class="setup">
+      <ol class="pipe">
+        <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 8h18v15H4zM10 23v3h18V11h-6M7 19.5l4.5-5 3.5 3.5 2.5-2.5L22 20"/></svg></span><div><span class="pp-n">01 Start</span><h3>A few example photos from your site</h3><p>Our engineer picks them from footage you already record. Nothing for your team to prepare.</p></div></li>
+        <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 10V5h5M28 10V5h-5M4 22v5h5M28 22v5h-5M10 11h12v10H10z"/></svg></span><div><span class="pp-n">02 Tune</span><h3>Tuned to your site</h3><p>Your cameras, your light, your products.</p></div></li>
+        <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M12 6H8v22h16V6h-4M12 4h8v5h-8zM11.5 18l3.5 3.5 6-7"/></svg></span><div><span class="pp-n">03 Measure</span><h3>Checked against your people</h3><p>The camera&rsquo;s result next to your own people&rsquo;s, before go-live.</p></div></li>
+        <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 10h14a2.5 2.5 0 012.5 2.5v7A2.5 2.5 0 0119 22H5a2.5 2.5 0 01-2.5-2.5v-7A2.5 2.5 0 015 10zM21.5 14l7-3.5v11l-7-3.5z"/><circle cx="8" cy="14.5" r="1.6"/></svg></span><div><span class="pp-n">04 Run</span><h3>Running on your cameras</h3><p>On site, with <a href="no-internet/">no internet needed</a>. Or from phone and drone photos.</p></div></li>
+        <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5a11 11 0 11-10.4 7.4M3 7.5l2.8 5 5-2.3M11.5 16.5l3.2 3.2 5.8-6.8"/></svg></span><div><span class="pp-n">05 Improve</span><h3>Self-improving after go-live</h3><p>It finds its own misses and gets better. A person approves every change.</p></div></li>
+      </ol>
+
+      <div class="report-col">
+        <aside class="report" aria-label="Example of an acceptance report">
+          <div class="rp-head"><span class="rp-title">Acceptance report</span><span class="tag-illus">Example layout</span></div>
+          <dl class="rp-rows">
+            <div><dt>Check</dt><dd>Cartons loaded at dispatch</dd></div>
+            <div><dt>Tested on</dt><dd>A day the system had never seen</dd></div>
+            <div><dt>Camera count</dt><dd class="rp-num">102</dd></div>
+            <div><dt>A person&rsquo;s count</dt><dd class="rp-num">103</dd></div>
+            <div><dt>Difference</dt><dd class="rp-num rp-ok">&minus;1%</dd></div>
+          </dl>
+          <div class="rp-sign"><span class="rp-stamp">Measured before go-live</span><span class="rp-line">Go-live approved by your team</span></div>
+          <!-- Link text stays generic: no client name is written by hand on this page. -->
+          <p class="rp-src">Figures from our <a href="case-studies/healthfields/">live case study</a>.</p>
+        </aside>
+        <div class="report-copy">
+          <h3>You see the measurement before anything runs.</h3>
+          <p>What it was tested on, how it scored against your own people, and what the camera cannot see.</p>
         </div>
-
-        <div class="timeline-step">
-          <div class="timeline-node">
-            <div class="tn-number">02</div>
-          </div>
-          <div class="timeline-content">
-            <div class="tc-phase">// Phase 02 · Days per new asset</div>
-            <h3 class="tc-title">Auto Expansion</h3>
-            <p class="tc-desc">A brand-new asset onboarded in days from <strong>40 images per site</strong>, and multiple assets come out of that one pool of 40.</p>
-          </div>
-        </div>
-
-        <div class="timeline-step">
-          <div class="timeline-node">
-            <div class="tn-number">03</div>
-          </div>
-          <div class="timeline-content">
-            <div class="tc-phase">// Phase 03 · Ongoing</div>
-            <h3 class="tc-title">Defect Intelligence</h3>
-            <p class="tc-desc">Anomalies flagged with confidence scores. Work orders and compliance evidence packages generated autonomously.</p>
-          </div>
-        </div>
-
-    </div>    </div>
-
-    <figure class="handfig reveal" id="handover">
-      <svg viewBox="0 0 1080 232" role="img" aria-label="How delivery works: our engineers deploy on your site for the first weeks, then hand the system over to your team" class="handsvg">
-        <defs>
-          <linearGradient id="hRail" x1="0" x2="1">
-            <stop offset="0%" stop-color="#D49040"/><stop offset="48%" stop-color="#D49040"/>
-            <stop offset="58%" stop-color="#8AAAC2"/><stop offset="100%" stop-color="#8AAAC2"/>
-          </linearGradient>
-          <radialGradient id="hGa"><stop offset="0%" stop-color="#D49040" stop-opacity=".20"/><stop offset="100%" stop-color="#D49040" stop-opacity="0"/></radialGradient>
-          <radialGradient id="hGb"><stop offset="0%" stop-color="#8AAAC2" stop-opacity=".17"/><stop offset="100%" stop-color="#8AAAC2" stop-opacity="0"/></radialGradient>
-        </defs>
-
-        <circle cx="250" cy="112" r="215" fill="url(#hGa)"/>
-        <circle cx="830" cy="112" r="215" fill="url(#hGb)"/>
-
-        <g font-family="DM Mono, monospace">
-          <!-- the rail -->
-          <line x1="40" y1="112" x2="1040" y2="112" stroke="url(#hRail)" stroke-width="2.4" opacity=".7"/>
-
-          <!-- us -->
-          <text x="40" y="34" fill="#D49040" font-size="10" letter-spacing="2.2" textLength="152" lengthAdjust="spacingAndGlyphs">WEEKS 1&ndash;4 &#183; WITH YOU</text>
-          <g class="h-side h-us">
-            <circle cx="72" cy="112" r="26" fill="rgba(212,144,64,.10)" stroke="#D49040" stroke-width="1.5"/>
-            <g fill="none" stroke="#D49040" stroke-width="1.5" stroke-linecap="round">
-              <circle cx="66" cy="106" r="4"/><path d="M59 121 a7 7 0 0 1 14 0"/>
-              <circle cx="80" cy="104" r="3.2" opacity=".6"/><path d="M75 118 a5.5 5.5 0 0 1 11 0" opacity=".6"/>
-            </g>
-            <text x="112" y="102" fill="#EEF2F8" font-size="15" font-weight="700">We stand it up</text>
-            <text x="112" y="124" fill="#7A8BA5" font-size="11.5">our engineers, on your site</text>
-          </g>
-          <g class="h-chips h-ca">
-            <g class="h-chip"><rect x="40" y="156" width="140" height="30" rx="15" fill="rgba(212,144,64,.07)" stroke="rgba(212,144,64,.38)"/><text x="110" y="175" text-anchor="middle" fill="#D49040" font-size="11" textLength="112" lengthAdjust="spacingAndGlyphs">we pick the 40</text></g>
-            <g class="h-chip"><rect x="190" y="156" width="152" height="30" rx="15" fill="rgba(212,144,64,.07)" stroke="rgba(212,144,64,.38)"/><text x="266" y="175" text-anchor="middle" fill="#D49040" font-size="11" textLength="124" lengthAdjust="spacingAndGlyphs">we tune the dial</text></g>
-            <g class="h-chip"><rect x="352" y="156" width="152" height="30" rx="15" fill="rgba(212,144,64,.07)" stroke="rgba(212,144,64,.38)"/><text x="428" y="175" text-anchor="middle" fill="#D49040" font-size="11" textLength="124" lengthAdjust="spacingAndGlyphs">we wire it in</text></g>
-          </g>
-
-          <!-- the handover -->
-          <circle class="h-ring" cx="540" cy="112" r="40" fill="none" stroke="#D49040" stroke-width="1.2"/>
-          <circle cx="540" cy="112" r="27" fill="#0D1420" stroke="rgba(140,180,210,.45)" stroke-width="1.4"/>
-          <g class="h-baton" fill="none" stroke="#D49040" stroke-width="1.8" stroke-linecap="round">
-            <path d="M531 103 l9 9 -9 9" /><path d="M544 103 l9 9 -9 9" opacity=".55"/>
-          </g>
-          <text x="540" y="70" text-anchor="middle" fill="#8AAAC2" font-size="9.5" letter-spacing="2.2" textLength="76" lengthAdjust="spacingAndGlyphs">HANDOVER</text>
-
-          <!-- you -->
-          <text x="1040" y="34" text-anchor="end" fill="#8AAAC2" font-size="10" letter-spacing="2.2" textLength="150" lengthAdjust="spacingAndGlyphs">FROM THEN ON &#183; YOURS</text>
-          <g class="h-agentic">
-            <rect x="806" y="50" width="234" height="30" rx="15" fill="rgba(40,200,180,.08)" stroke="#28C8B4" stroke-width="1.2"/>
-            <circle class="h-liv" cx="828" cy="65" r="4" fill="#28C8B4"/>
-            <text x="846" y="69" fill="#28C8B4" font-size="10" letter-spacing="1.8" textLength="176" lengthAdjust="spacingAndGlyphs">AGENTIC &#183; RUNS UNATTENDED</text>
-          </g>
-          <g class="h-side h-you">
-            <circle cx="1008" cy="112" r="26" fill="rgba(140,180,210,.10)" stroke="#8AAAC2" stroke-width="1.5"/>
-            <g fill="none" stroke="#8AAAC2" stroke-width="1.5" stroke-linecap="round">
-              <circle cx="1002" cy="106" r="4"/><path d="M995 121 a7 7 0 0 1 14 0"/>
-              <circle cx="1016" cy="104" r="3.2" opacity=".6"/><path d="M1011 118 a5.5 5.5 0 0 1 11 0" opacity=".6"/>
-            </g>
-            <text x="968" y="102" text-anchor="end" fill="#EEF2F8" font-size="15" font-weight="700">You run it</text>
-            <text x="968" y="124" text-anchor="end" fill="#7A8BA5" font-size="11.5">an autonomous agent, your call</text>
-          </g>
-          <g class="h-chips h-cb">
-            <g class="h-chip"><rect x="584" y="156" width="150" height="30" rx="15" fill="rgba(140,180,210,.07)" stroke="rgba(140,180,210,.40)"/><text x="659" y="175" text-anchor="middle" fill="#8AAAC2" font-size="11" textLength="118" lengthAdjust="spacingAndGlyphs">you start runs</text></g>
-            <g class="h-chip"><rect x="746" y="156" width="140" height="30" rx="15" fill="rgba(140,180,210,.07)" stroke="rgba(140,180,210,.40)"/><text x="816" y="175" text-anchor="middle" fill="#8AAAC2" font-size="11" textLength="106" lengthAdjust="spacingAndGlyphs">you approve</text></g>
-            <g class="h-chip"><rect x="898" y="156" width="142" height="30" rx="15" fill="rgba(140,180,210,.07)" stroke="rgba(140,180,210,.40)"/><text x="969" y="175" text-anchor="middle" fill="#8AAAC2" font-size="11" textLength="118" lengthAdjust="spacingAndGlyphs">it improves itself</text></g>
-          </g>
-
-          <text x="540" y="216" text-anchor="middle" fill="#3E4A5E" font-size="10">no services retainer &#183; nothing in the loop waits on us</text>
-
-          <g class="h-tok"><circle r="13" fill="#D49040" opacity=".16"/><circle r="6.5" fill="#D49040" opacity=".4"/><circle r="3.6" fill="#F5C98A"/></g>
-        </g>
-      </svg>
-      <figcaption><b class="hc-us">Hands-on while we onboard you.</b><span class="hc-sep" aria-hidden="true"></span><b class="hc-you">Self-serve once it is yours.</b></figcaption>
-    </figure>
-
-    <div class="how-proof reveal"><span id="flywheel"></span>
-      <p class="how-proof-line">Assets, novel assets and defects: detected, self-improved, delivered in open formats. Held-out across 22 public datasets, the loop improved the deployed detector <strong>20 times out of 22</strong>, closing a typical <strong>18% of the remaining gap</strong> with no further labelling on your side.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="agentic-bg" id="economics">
-  <div class="section-inner">
-    <div class="eyebrow reveal">// After It Ships</div>
-    <h2 class="reveal">A research scientist<br><em>that never sleeps.</em></h2>
-    <p class="section-sub reveal">A fixed, hand-labelled model starts drifting from field conditions the day it ships, and the usual fix is another labelling round. Yours ships with a research scientist instead. It reads the literature, finds the methods worth trying on <em>your</em> problem, designs the experiment, runs it overnight on your hardware, and keeps only what raises the score, then goes again. <strong>One recent experiment lifted accuracy by 4.4 points.</strong> Nobody asked it to.</p>
+<!-- SELF-IMPROVING: full section on the home page (Umang 22 Dec). -->
+<section class="sec sec--dark" id="self-improving" aria-labelledby="imp-h">
+  <span id="economics" class="anchor"></span>
+  <div class="wrap">
+    <p class="eyebrow">Self-improving</p>
+    <h2 id="imp-h">A research scientist <em>that never sleeps.</em></h2>
+    <p class="section-sub">It reads the latest research, designs the experiment, runs it overnight, and keeps only what raises the score. <strong>One recent experiment lifted accuracy by 4.4 points. Nobody asked it to.</strong></p>
 
-    <div class="loop-tri reveal">
-      <svg class="lt-svg" viewBox="0 0 600 568" fill="none" xmlns="http://www.w3.org/2000/svg">
-
-        <!-- Subtle node glows -->
-        <circle cx="300" cy="68" r="72" fill="rgba(191,123,48,0.055)"/>
-        <circle cx="68" cy="480" r="72" fill="rgba(64,200,232,0.055)"/>
-        <circle cx="532" cy="480" r="72" fill="rgba(40,200,64,0.055)"/>
-
-        <!-- Triangle interior fill -->
-        <polygon points="300,68 68,480 532,480" fill="rgba(238,242,248,0.012)"/>
-
-        <!-- Triangle edges -->
-        <line x1="300" y1="68" x2="68" y2="480" stroke="rgba(238,242,248,0.10)" stroke-width="1.5"/>
-        <line x1="68" y1="480" x2="532" y2="480" stroke="rgba(238,242,248,0.10)" stroke-width="1.5"/>
-        <line x1="532" y1="480" x2="300" y2="68" stroke="rgba(238,242,248,0.10)" stroke-width="1.5"/>
-
-        <!-- Traveling dots -->
-        <circle class="lt-dot lt-dot-1" r="5.5" fill="#BF7B30"/>
-        <circle class="lt-dot lt-dot-2" r="5.5" fill="#40C8E8"/>
-        <circle class="lt-dot lt-dot-3" r="5.5" fill="#28C840"/>
-
-        <!-- ── DETECT node (top) ── -->
-        <circle cx="300" cy="68" r="36" stroke="#BF7B30" stroke-width="1.5" fill="rgba(10,14,22,0.97)"/>
-        <text x="300" y="62" text-anchor="middle" font-family="DM Mono,monospace" font-size="13" letter-spacing="1.5" fill="#BF7B30">01</text>
-        <text x="300" y="78" text-anchor="middle" font-family="DM Mono,monospace" font-size="9" letter-spacing="0.5" fill="rgba(191,123,48,0.55)">read</text>
-        <!-- Label above -->
-        <text x="300" y="14" text-anchor="middle" font-family="DM Mono,monospace" font-size="16" letter-spacing="3" fill="rgba(191,123,48,0.92)">READ</text>
-        <text x="300" y="31" text-anchor="middle" font-family="DM Mono,monospace" font-size="11" letter-spacing="0.5" fill="rgba(191,123,48,0.48)">the literature &amp; your results</text>
-
-        <!-- ── DIAGNOSE node (bottom-left) ── -->
-        <circle cx="68" cy="480" r="36" stroke="#40C8E8" stroke-width="1.5" fill="rgba(10,14,22,0.97)"/>
-        <text x="68" y="474" text-anchor="middle" font-family="DM Mono,monospace" font-size="13" letter-spacing="1.5" fill="#40C8E8">02</text>
-        <text x="68" y="490" text-anchor="middle" font-family="DM Mono,monospace" font-size="9" letter-spacing="0.5" fill="rgba(64,200,232,0.55)">design</text>
-        <!-- Label below -->
-        <text x="68" y="528" text-anchor="middle" font-family="DM Mono,monospace" font-size="16" letter-spacing="3" fill="rgba(64,200,232,0.92)">EXPERIMENT</text>
-        <text x="68" y="547" text-anchor="middle" font-family="DM Mono,monospace" font-size="11" letter-spacing="0.5" fill="rgba(64,200,232,0.48)">designs it, runs it overnight</text>
-
-        <!-- ── FIX node (bottom-right) ── -->
-        <circle cx="532" cy="480" r="36" stroke="#28C840" stroke-width="1.5" fill="rgba(10,14,22,0.97)"/>
-        <text x="532" y="474" text-anchor="middle" font-family="DM Mono,monospace" font-size="13" letter-spacing="1.5" fill="#28C840">03</text>
-        <text x="532" y="490" text-anchor="middle" font-family="DM Mono,monospace" font-size="9" letter-spacing="0.5" fill="rgba(40,200,64,0.55)">keep</text>
-        <!-- Label below -->
-        <text x="532" y="528" text-anchor="middle" font-family="DM Mono,monospace" font-size="16" letter-spacing="3" fill="rgba(40,200,64,0.92)">KEEP</text>
-        <text x="532" y="547" text-anchor="middle" font-family="DM Mono,monospace" font-size="11" letter-spacing="0.5" fill="rgba(40,200,64,0.48)">only what raises the score</text>
-
-        <!-- ── Edge annotations (new info only) ── -->
-        <!-- Left edge: Detect→Diagnose, positioned along left edge outside triangle -->
-        <text x="178" y="265" text-anchor="end" font-family="DM Mono,monospace" font-size="14" letter-spacing="0.5" fill="rgba(238,242,248,0.50)">a method worth trying ›</text>
-        <!-- Right edge: Fix→Detect, positioned along right edge outside triangle -->
-        <text x="422" y="265" text-anchor="start" font-family="DM Mono,monospace" font-size="14" letter-spacing="0.5" fill="rgba(238,242,248,0.50)">‹ score improved</text>
-        <!-- Bottom edge: near Diagnose→Fix, y~455 -->
-        <text x="300" y="457" text-anchor="middle" font-family="DM Mono,monospace" font-size="14" letter-spacing="0.5" fill="rgba(238,242,248,0.50)">built and measured</text>
-
-        <!-- ── Center content ── -->
-        <text x="300" y="304" text-anchor="middle" font-family="DM Mono,monospace" font-size="9.5" letter-spacing="3.5" fill="rgba(238,242,248,0.22)">ONE CYCLE</text>
-        <text x="300" y="348" text-anchor="middle" font-family="DM Mono,monospace" font-size="40" font-weight="700" fill="rgba(238,242,248,0.055)" letter-spacing="-1">&lt;24h</text>
-        <text x="300" y="370" text-anchor="middle" font-family="DM Mono,monospace" font-size="9.5" letter-spacing="1.5" fill="rgba(238,242,248,0.18)">read → experiment → keep</text>
-
-      </svg>
-
-    </div>
-
-    <div class="agent-cards reveal">
-      <div class="agent-card">
-        <div class="ac-kicker">// It reads</div>
-        <h3 class="ac-title">Finds the methods worth trying on your problem</h3>
-        <p class="ac-body">New work appears constantly and almost none of it applies to you. The agent reads it against your results and your imagery, and shortlists what is worth an experiment.</p>
+    <div class="imp-grid">
+      <div class="loop" role="img" aria-label="The self-improving loop: the check runs, the system finds its own misses, it learns and measures, and a person approves before anything is deployed">
+        <svg viewBox="0 0 360 360" aria-hidden="true">
+          <circle cx="180" cy="180" r="118" class="lp-track"/>
+          <circle cx="180" cy="180" r="118" class="lp-arc" stroke-dasharray="120 622"/>
+          <g class="lp-nodes" text-anchor="middle">
+            <g class="lp-n n1"><circle cx="180" cy="62" r="30"/><text x="180" y="66">RUN</text></g>
+            <g class="lp-n n2"><circle cx="298" cy="180" r="30"/><text x="298" y="184">FIND</text></g>
+            <g class="lp-n n3"><circle cx="180" cy="298" r="30"/><text x="180" y="302">LEARN</text></g>
+            <g class="lp-n n4"><circle cx="62" cy="180" r="30"/><text x="62" y="184">GATE</text></g>
+          </g>
+          <text x="180" y="172" text-anchor="middle" class="lp-c1">Better every cycle.</text>
+          <text x="180" y="194" text-anchor="middle" class="lp-c2">A person approves</text>
+          <text x="180" y="211" text-anchor="middle" class="lp-c2">every change.</text>
+        </svg>
       </div>
-      <div class="agent-card">
-        <div class="ac-kicker">// It experiments</div>
-        <h3 class="ac-title">Runs it overnight, on your hardware</h3>
-        <p class="ac-body">It builds the experiment, runs it against your held-out data, and measures the result, with no ML engineer of yours in the loop and nothing leaving your network.</p>
-        <div class="ac-metric">Most recent gain: <b>+4.4 points of accuracy</b>, from an experiment nobody scheduled.</div>
-      </div>
-      <div class="agent-card is-human">
-        <div class="ac-kicker">// You approve</div>
-        <h3 class="ac-title">Nothing ships without this step</h3>
-        <p class="ac-body">See what changed, what it was measured against, and by how much. Then approve or reject.</p>
-        <div class="ac-metric">Autonomous experimentation, <b>human-gated deployment</b>.</div>
+
+      <div class="imp-cards">
+        <article class="imp">
+          <p class="imp-fig">+4.4<small>points</small></p>
+          <div><h3>It improves itself</h3><p>It picks the methods worth trying, runs the experiment and measures it on data it has never seen.</p></div>
+        </article>
+        <article class="imp">
+          <p class="imp-fig">20<small>of 22</small></p>
+          <div><h3>It learns from your footage</h3><p>With no extra work from your team. In tests on 22 public datasets, it improved the running system 20 times, closing a typical 18% of the remaining gap.</p>
+          <span class="dots22" aria-hidden="true"></span></div>
+        </article>
+        <article class="imp imp--gate">
+          <p class="imp-fig imp-fig--ic" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+          <div><h3>You approve</h3><p><strong>Nothing deploys itself: a human approves every promotion.</strong> The update arrives as a signed file.</p></div>
+        </article>
       </div>
     </div>
-
-    <p class="agent-foot reveal">That is the half that improves the <strong>model</strong>. The other half improves the <strong>data</strong>: the auto-labelling flywheel mines your own archive, verifies what it finds and retrains, with nobody drawing a box. <a href="#platform">See how the flywheel works &rarr;</a> Both are agents, both run inside your environment, and both are designed to hand over: yours to start, pause and audit.</p>
+    <p class="why-close">Most systems are at their best on day one. <em>Ours keeps getting better.</em></p>
+    <p><a class="text-link" href="self-improving/">How it improves itself &rarr;</a></p>
   </div>
 </section>
 
-<section id="moat">
-  <div class="section-inner">
-    <div class="eyebrow reveal">// Why VisorVolt</div>
-    <h2 class="reveal">Every serious vendor trains on your data.<br><em>The question is who pays for it.</em></h2>
-    <span id="differentiation"></span>
-    <p class="section-sub reveal">Every vendor trains on your data. Almost all of them make you label it, one vertical at a time, so each new asset is a fresh annotation project on your budget. Ours generates and verifies its own. The difference is not a benchmark score. It is who pays to expand coverage, and which direction accuracy moves after deployment.</p>
-
-    <div class="why-features">
-      <div class="wf-row reveal">
-        <div class="wf-left">
-          <div class="stat stat--inline">
-            <div class="stat-fig">8<span class="stat-unit">%</span></div>
-            <div class="stat-label">what off-the-shelf scores on this imagery</div>
-          </div>
-        </div>
-        <div class="wf-right">
-          <h3 class="wf-title">Proof the domain is hard</h3>
-          <p class="wf-desc">Off-the-shelf models score about <strong>8%</strong> here, and <strong>0.000</strong> on a class they have never seen. Everyone has to train. The only questions are who pays for the labels and what happens after it ships.</p>
-        </div>
-      </div>
-      <div class="wf-row reveal">
-        <div class="wf-left">
-          <div class="stat stat--inline">
-            <div class="stat-fig">$0</div>
-            <div class="stat-label">labeling cost to you</div>
-          </div>
-        </div>
-        <div class="wf-right">
-          <h3 class="wf-title">Who pays to expand coverage</h3>
-          <p class="wf-desc">For label-dependent vendors, every new asset is a project on your budget and your timeline. Ours generates and verifies its own training data: new assets in days, from 40 images per site, several out of the same 40.</p>
-        </div>
-      </div>
-      <div class="wf-row reveal">
-        <div class="wf-left">
-          <div class="stat stat--inline">
-            <div class="stat-fig">0</div>
-            <div class="stat-label">cloud required</div>
-          </div>
-        </div>
-        <div class="wf-right">
-          <h3 class="wf-title">Beats the cloud. Without the cloud.</h3>
-          <p class="wf-desc">Everyone else phones home to the cloud for the hard part: checking what it found. Ours doesn&rsquo;t. Our on-prem verifier <strong>scores F1 0.80 against a leading cloud model&rsquo;s 0.71</strong>, held-out, with nothing leaving your network, and it tells you <strong>when it is unsure</strong>. The whole pipeline, verification included, runs inside your NERC CIP boundary. <span class="wf-fine">Zero external calls, on-prem or in your own cloud.</span></p>
-        </div>
-      </div>
-      <div class="wf-row reveal">
-        <div class="wf-left">
-          <div class="stat stat--inline">
-            <div class="stat-fig">0</div>
-            <div class="stat-label">services retainer to keep it improving</div>
-          </div>
-        </div>
-        <div class="wf-right">
-          <h3 class="wf-title">We stand it up. Then it runs without us.</h3>
-          <p class="wf-desc">Our engineers deploy forward, on your site, and get it running on your imagery and your hardware. After that both halves, the labelling flywheel and the research scientist, are <strong>agents your own team operates</strong>: start a run, review what it proposes, promote what you accept. <strong>It is designed to run without us</strong>, and it improves on its own rather than on a services contract. <span class="wf-fine">Hands-on while we onboard you; self-serve once it is yours. <a href="#handover">See the handover &rarr;</a></span></p>
-        </div>
-      </div>
-      <div class="wf-row reveal">
-        <div class="wf-left">
-          <div class="stat stat--inline">
-            <div class="stat-fig">9<span class="stat-unit">&times;</span></div>
-            <div class="stat-label">fewer false alarms</div>
-          </div>
-        </div>
-        <div class="wf-right">
-          <h3 class="wf-title">The number buyers actually feel</h3>
-          <p class="wf-desc">Accuracy is not what wastes a crew&rsquo;s day. False alarms are. On frames containing none of the target assets, the pooled 40-image model emits <strong>11.5 false detections per 100 frames</strong> against <strong>104.8</strong> for the three single-asset models it replaces, roughly <strong>9&times; fewer</strong>.</p>
-        </div>
-      </div>
+<!-- 6 PROOF: two real model outputs shown large, a compact gallery, and the full set on the proof page -->
+<section class="sec sec--alt" id="proof" aria-labelledby="proof2-h">
+  <!-- Old links to #domains, #why, #moat and #differentiation land on this section. -->
+  <span id="domains" class="anchor"></span><span id="why" class="anchor"></span><span id="moat" class="anchor"></span><span id="differentiation" class="anchor"></span>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">The proof</p>
+      <h2 id="proof2-h">39 datasets. None of them ours. None of them failed.</h2></div>
+      <p class="section-sub">We set the pass mark <strong>before</strong> the test: 55% of what a system built from thousands of examples scores. <strong>All 39 passed.</strong></p>
     </div>
 
-    
-
-    <p class="problem-close reveal">Same category. Different economics.</p>
+    <div class="pf">
+<!-- BUILD:DOMLG -->
+      <figure class="dom dom--lg"><img src="assets/domains/construction-safety-gsnvb.jpg" alt="Construction: people on site, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Construction</span><span class="dom-meta">Site safety</span><span class="dom-score">96%</span><span class="dom-bar" style="--v:96%"></span></figcaption></figure>
+      <figure class="dom dom--lg"><img src="assets/defects/pcb-open.jpg" alt="Electronics manufacturing: open-circuit defects found on an inspection frame the model had never seen" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Electronics</span><span class="dom-meta">Board inspection</span><span class="dom-score">96%</span><span class="dom-bar" style="--v:96%"></span></figcaption></figure>
+<!-- /BUILD:DOMLG -->
+      <div class="stats stats--col">
+        <div class="stat"><p class="stat-fig">89%</p><p class="stat-lab"><b>of the accuracy of a system built from thousands of examples</b>, from a few dozen. Median across 39 public datasets.</p></div>
+        <div class="stat"><p class="stat-fig">9&times;</p><p class="stat-lab"><b>fewer false alarms.</b> 11.5 per 100 empty frames, against 104.8 for the three separate single-purpose systems it replaces.</p></div>
+        <div class="stat"><p class="stat-fig">93%</p><p class="stat-lab"><b>Field proof &middot; same engine, different industry.</b> 42 of 45 problem photos flagged on 74 telecom towers the system had never seen.</p></div>
+      </div>
+    </div>
+<!-- BUILD:DOMSM -->
+<div class="dom-strip"><figure class="dom dom--sm"><img src="assets/domains/truck-movement.jpg" alt="Logistics: chassis found in a container terminal, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Logistics</span><span class="dom-meta">Container terminal</span><span class="dom-score">93%</span><span class="dom-bar" style="--v:93%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/domains/document-parts.jpg" alt="Documents: tables found on a page, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Documents</span><span class="dom-meta">Tables on a page</span><span class="dom-score">97%</span><span class="dom-bar" style="--v:97%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/domains/cell-towers.jpg" alt="Telecom: tower joints, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Telecom</span><span class="dom-meta">Tower joints</span><span class="dom-score">75%</span><span class="dom-bar" style="--v:75%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/defects/leaf-disease-nsdsr.jpg" alt="Agriculture: crop mildew found on a leaf, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Agriculture</span><span class="dom-meta">Crop mildew</span><span class="dom-score">80%</span><span class="dom-bar" style="--v:80%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/defects/corrosion-bi3q3.jpg" alt="Civil structures: cracks found on a bridge, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Civil structures</span><span class="dom-meta">Structural cracking</span><span class="dom-score">79%</span><span class="dom-bar" style="--v:79%"></span></figcaption></figure><figure class="dom dom--sm"><img src="assets/defects/cable-damage.jpg" alt="Industrial: a cable break found, real output from a VisorVolt model" loading="lazy" decoding="async" width="640" height="640"><figcaption><span class="dom-name">Industrial</span><span class="dom-meta">Cable break</span><span class="dom-score">60%</span><span class="dom-bar" style="--v:60%"></span></figcaption></figure></div>
+<!-- /BUILD:DOMSM -->
+    <div class="pf-foot">
+      <p class="dom-foot"><span class="dom-key" aria-hidden="true"></span>Real model outputs. Bars: share of the accuracy of a system built from thousands of examples, reached from a few dozen. Line: the 55% pass mark. Cable break at 60% is our weakest, shown on purpose.</p>
+      <p class="pf-links"><a class="text-link" href="proof/">All the proof, and how we measured &rarr;</a><a class="text-link" href="why/">Why general AI is not enough &rarr;</a></p>
+    </div>
   </div>
 </section>
 
-<section class="cta-bg cta-band">
-  <div class="cta-inner">
-    <p class="cta-band-line reveal">Forty images. Everything after that runs on your hardware.</p>
-    <div class="reveal"><a href="mailto:umang@visorvolt.ai?subject=Start%20with%2040%20images" class="btn-primary">Start with 40 images &rarr;</a></div>
-  </div>
-</section>
-
+<!-- WHAT'S NEW: the newest three posts, compact -->
 <!-- BUILD:NEWS -->
-<section class="news-band" id="news" aria-labelledby="news-h">
-  <div class="section-inner">
-    <div class="eyebrow">// News and updates</div>
+<section class="sec sec--band news-band" id="news" aria-labelledby="news-h">
+  <div class="wrap">
     <div class="nu-head"><h2 id="news-h">What&rsquo;s new</h2><a class="text-link" href="news/">All news &rarr;</a></div>
-    <div class="nu-grid"><a class="nu-card" href="news/prolifics-partnership/"><span class="nu-meta"><span class="nu-kind">Partnership</span><time datetime="2026-10-26">26 October 2026</time></span><span class="nu-title">VisorVolt and Prolifics sign a systems integrator partnership</span><span class="nu-sub">Prolifics, a global systems integrator with 2,000+ experts, will deliver VisorVolt vision AI to its clients, across every industry.</span></a><a class="nu-card" href="news/zebra-isv-partner/"><span class="nu-meta"><span class="nu-kind">Partnership</span><time datetime="2026-10-26">26 October 2026</time></span><span class="nu-title">VisorVolt becomes a Zebra Technologies Registered ISV</span><span class="nu-sub">VisorVolt joined Zebra Technologies&rsquo; PartnerConnect program as a Registered ISV, in North America and Asia-Pacific.</span></a><a class="nu-card" href="news/healthfields-live/"><span class="nu-meta"><span class="nu-kind">Customer</span><time datetime="2026-10-26">26 October 2026</time></span><span class="nu-title">Healthfields counts cartons with VisorVolt, live in production</span><span class="nu-sub">Healthfields counts cartons at dispatch and on the packing line with its existing cameras, on site with no internet. The case study is kept up to date.</span></a><a class="nu-card nu-card--log" href="case-studies/healthfields/"><span class="nu-meta"><span class="nu-kind"><span class="live-dot" aria-hidden="true"></span>Live log</span><time datetime="2026-10-26">26 October 2026</time></span><span class="nu-title">Healthfields case study updated</span><span class="nu-sub">Published this case study with the measurements so far.</span></a></div>
+    <div class="nu-list"><a class="nu-row" href="news/cpai-features-healthfields-deployment/"><span class="nu-meta"><time datetime="2026-12-22">22 December 2026</time><span class="nu-kind">In the press</span></span><span class="nu-title">Canadian Physical AI Institute features VisorVolt’s Healthfields deployment</span></a><a class="nu-row" href="news/prolifics-partnership/"><span class="nu-meta"><time datetime="2026-10-26">26 October 2026</time><span class="nu-kind">Partnership</span></span><span class="nu-title">VisorVolt and Prolifics sign a systems integrator partnership</span></a><a class="nu-row" href="news/zebra-isv-partner/"><span class="nu-meta"><time datetime="2026-10-26">26 October 2026</time><span class="nu-kind">Partnership</span></span><span class="nu-title">VisorVolt becomes a Zebra Technologies Registered ISV</span></a></div>
   </div>
 </section>
 <!-- /BUILD:NEWS -->
 
-<section class="founder-bg" id="founder">
-  <div class="section-inner">
-    <div class="eyebrow reveal">// The Founder</div>
-    <h2 class="reveal">Built by someone who<br><em>has done this before.</em></h2>
-    <div class="founder-grid">
-      <div class="reveal" style="flex-shrink:0">
-        <img class="founder-photo" src="assets/founder.jpg" alt="Umang Sharma, Founder & CEO, VisorVolt">
-      </div>
-      <div>
-        <div class="founder-name reveal">Umang Sharma</div>
-        <div class="founder-role reveal">Founder &amp; CEO · VisorVolt</div>
-        <p class="founder-bio reveal">A decade building production AI at scale: geospatial ML platforms at TomTom serving 500M+ users, co-founder and CTO of a US VC-backed technology company, and a published authority on deep learning.</p>
-        <ul class="founder-creds reveal">
-          <li>Wiley Technical Author · Foreword by Google AI lead</li>
-          <li>Ex Lead Applied Scientist · TomTom · 500M+ users</li>
-          <li>Guest Faculty · IITs &amp; IIMs</li>
-          <li>US O-1 Extraordinary Ability Visa</li>
-          <li>Co-Founder &amp; CTO · ThreeV Technologies · Departed 2026</li>
-        </ul>
-        <div class="founder-links reveal">
-          <a href="https://linkedin.com/in/umang-sharma-datascience" target="_blank" class="founder-link">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
-          <a href="mailto:umang@visorvolt.ai" class="founder-link">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            umang@visorvolt.ai
-          </a>
-        </div>
-      </div>
+<!-- 7 CONTACT, with one line on the founder -->
+<section class="sec cta" id="contact" aria-labelledby="cta-h">
+  <span id="founder" class="anchor"></span>
+  <div class="wrap cta-inner">
+    <p class="eyebrow">Get started</p>
+    <h2 id="cta-h">Start with one check <em>your people do by eye.</em></h2>
+    <p class="section-sub">Our engineer sets it up on the cameras you already have. Days, not months.</p>
+    <div class="cta-actions">
+      <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="btn-primary btn-lg">Start with one check &rarr;</a>
+      <a href="mailto:umang@visorvolt.ai" class="btn-outline btn-lg">Talk to the founder</a>
     </div>
+    <a class="fd-line" href="founder/"><img src="assets/founder.jpg" alt="" width="400" height="420" loading="lazy" decoding="async"><span><b>Umang Sharma</b> &middot; Founder &amp; CEO. A decade building production AI at scale. <span class="fd-go">About the founder &rarr;</span></span></a>
+    <p class="cta-note">umang@visorvolt.ai &middot; visorvolt.ai</p>
   </div>
 </section>
 
-<section class="cta-bg" id="contact">
-  <div class="cta-inner">
-    <div class="eyebrow reveal" style="color:var(--orange)">// Get Started</div>
-    <h2 class="reveal">Start with imagery<br><em>you're already collecting.</em></h2>
-    <p class="section-sub reveal" style="margin:0 auto 40px">
-      40 images per site, and we pick the 40. Days, not months. No labelling project, no infrastructure change, no commitment.
-    </p>
-    <div class="cta-actions reveal">
-      <a href="mailto:umang@visorvolt.ai?subject=Start%20with%2040%20images" class="btn-primary" style="font-size:15px;padding:15px 32px">Start with 40 images &rarr;</a>
-      <a href="mailto:umang@visorvolt.ai" class="btn-outline" style="font-size:15px;padding:15px 32px">Talk to the founder</a>
-    </div>
-    <p class="cta-note reveal">umang@visorvolt.ai · visorvolt.ai</p>
-  </div>
-</section>
+</main>
+
+<dialog class="story" id="story" aria-label="The VisorVolt story in 60 seconds">
+  <form method="dialog"><button class="story-x" aria-label="Close video">&times;</button></form>
+  <video id="story-v" controls playsinline preload="none" poster="assets/video/story-poster.jpg" data-src="assets/video/story.mp4" width="1920" height="1080">
+    <track kind="captions" src="assets/video/story.vtt" srclang="en" label="English" default>
+  </video>
+</dialog>
 
 <!-- BUILD:FOOTER -->
 <footer class="site-footer">
   <div class="footer-top">
-    <a class="footer-logo" href="./" aria-label="VisorVolt home"><svg viewBox="0 0 500 100" aria-hidden="true">
-      <polygon points="50,10 84,30 84,70 50,90 16,70 16,30" fill="none" stroke="#1E4080" stroke-width="5" stroke-linejoin="round"/>
+    <div><a class="footer-logo" href="./"><svg viewBox="0 0 300 100" role="img" aria-label="VisorVolt">
+      <polygon points="50,10 84,30 84,70 50,90 16,70 16,30" fill="none" class="lg-h" stroke-width="5" stroke-linejoin="round"/>
       <polyline points="16,30 50,10 84,30" fill="none" stroke="#E07B00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-      <polygon points="50,26 72,38 72,62 50,74 28,62 28,38" fill="none" stroke="#1E4080" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="50,26 72,38 72,62 50,74 28,62 28,38" fill="none" class="lg-h" stroke-width="2" stroke-linejoin="round"/>
       <line x1="16" y1="50" x2="84" y2="50" stroke="#E07B00" stroke-width="2.5" stroke-linecap="round"/>
       <circle cx="16" cy="30" r="3.5" fill="#E07B00"/>
-      <circle cx="84" cy="30" r="3.5" fill="#1E4080" stroke="#E07B00" stroke-width="2"/>
+      <circle cx="84" cy="30" r="3.5" class="lg-hf" stroke="#E07B00" stroke-width="2"/>
       <polygon points="50,28 40,48 49,48 44,64 62,49 52,49 57,28" fill="#E07B00"/>
-      <text font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="800" letter-spacing="-1">
-        <tspan x="100" y="58" fill="#FFFFFF">Visor</tspan><tspan fill="#BF7B30">Volt</tspan>
+      <text font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="800" letter-spacing="-1">
+        <tspan x="100" y="66" class="lg-a">Visor</tspan><tspan class="lg-b">Volt</tspan>
       </text>
-      <text x="100" y="78" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#6B8BB0" letter-spacing="2.5">DOMAIN-AGNOSTIC VISION</text>
-    </svg></a>
+    </svg></a><p class="footer-tag">Domain-agnostic vision</p></div>
     <div class="footer-groups">
-    <div class="footer-group"><h2 class="footer-h">Product</h2><a href="#domains">Proof</a><a href="#platform">How It Works</a><a href="#economics">After It Ships</a><a href="no-internet/">Runs with no internet</a></div>
-    <div class="footer-group"><h2 class="footer-h">Customers</h2><a href="case-studies/healthfields/">Healthfields</a></div>
-    <div class="footer-group"><h2 class="footer-h">Partners</h2><a href="partners/prolifics/">Prolifics</a><a href="partners/zebra/">Zebra Technologies</a></div>
-    <div class="footer-group"><h2 class="footer-h">Company</h2><a href="news/">News</a><a href="#founder">Founder</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/company/visorvolt/">LinkedIn</a></div>
+    <div class="footer-group"><h2 class="footer-h">Product</h2><a href="#checks">What it checks</a><a href="#product">The product</a><a href="#how">How it works</a><a href="no-internet/">Runs with no internet</a></div>
+    <div class="footer-group"><h2 class="footer-h">Proof</h2><a href="proof/">The proof</a><a href="why/">Why general AI is not enough</a><a href="self-improving/">Self-improving</a><a href="vision/">Vision</a></div>
+    <div class="footer-group"><h2 class="footer-h">Customers and partners</h2><a href="case-studies/healthfields/">Healthfields</a><a href="partners/prolifics/">Prolifics</a><a href="partners/zebra/">Zebra Technologies</a></div>
+    <div class="footer-group"><h2 class="footer-h">Company</h2><a href="news/">News</a><a href="founder/">Founder</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/company/visorvolt/">LinkedIn</a></div>
     </div>
   </div>
   <div class="footer-copy">&copy; 2026 VisorVolt Inc. &nbsp;&middot;&nbsp; Allerton Street, Redwood City, CA 94063 &nbsp;&middot;&nbsp; umang@visorvolt.ai</div>
@@ -943,7 +503,7 @@
 </footer>
 <!-- /BUILD:FOOTER -->
 
-<script src="js/main.js"></script>
+<script src="js/site.js" defer></script>
 <script data-goatcounter="https://umangai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
