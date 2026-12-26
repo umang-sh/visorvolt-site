@@ -2,7 +2,8 @@
 User-agent: *
 Allow: /
 
-# Crawlers that collect training data for AI models may not.
+# Crawlers that collect training data for AI models may not. Google-Extended is allowed (26 Dec 2026, founder):
+# blocking it also keeps the site out of answers in the Gemini app.
 User-agent: GPTBot
 Disallow: /
 
@@ -10,9 +11,6 @@ User-agent: ClaudeBot
 Disallow: /
 
 User-agent: CCBot
-Disallow: /
-
-User-agent: Google-Extended
 Disallow: /
 
 User-agent: Applebot-Extended

@@ -931,3 +931,15 @@ footer.site-footer{background:var(--navy);color:var(--d-text);border-top:1px sol
 .v3-pr-ar{height:22px;background:linear-gradient(180deg,var(--sheet) 50%,var(--orange-soft) 50%)}
 .v3-pr-ar svg{transform:rotate(90deg)}
 }
+/* no-internet page table and home band (26 Dec 2026) */
+.ni-table{width:100%;max-width:720px;border-collapse:collapse;margin:18px 0 22px;font-size:15.5px}
+.ni-table th{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:500;padding:0 12px 10px 0;border-bottom:2px solid var(--ink)}
+.ni-table td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);color:var(--ink2);line-height:1.5;vertical-align:top}
+.ni-table td:last-child{color:var(--ink);font-weight:600;white-space:normal;width:38%}
+.ni-points{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ni-points li{border-top:2px solid var(--orange-deep);padding:18px 8px 0 0;min-width:0}
+.ni-points h3{font-size:21px;line-height:1.15;margin-bottom:8px}
+.ni-points p{font-size:15.5px;color:var(--fg2);line-height:1.6}
+.ni-more{margin-top:28px}
+.hero-facts b a{color:inherit;text-decoration:underline;text-decoration-color:var(--orange-deep);text-underline-offset:3px}
+@media(max-width:900px){.ni-points{grid-template-columns:minmax(0,1fr)}}
