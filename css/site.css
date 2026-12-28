@@ -1007,3 +1007,21 @@ footer.site-footer{background:var(--navy);color:var(--d-text);border-top:1px sol
 @media(max-width:520px){.why-proof{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.uc.why-grid .text-link{grid-column:2;margin-top:6px}}
 .wp-dots,.wp-tiles{max-width:300px}
+
+/* Operating model (28 Dec 2026): status labels on the loop, who decides what */
+.prod-tag{font-family:var(--display);font-size:1.15rem;font-weight:700;color:var(--orange-deep);margin:0 0 8px}
+.prod-steps--loop{padding-left:20px}
+.prod-steps--loop li{margin:10px 0;line-height:1.5}
+.prod-status-note{font-size:.95rem;color:var(--ink2);margin:10px 0 0;max-width:760px}
+.v3-cmf--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.v3-cmf--4 .st{align-self:flex-start;margin:12px 0 0}
+.v3-cmf .v3-note{font-size:14px;line-height:1.45;margin-top:10px}
+.vb-lad .st{margin-left:0;margin-top:4px;display:inline-block;white-space:normal}
+.who{margin:clamp(28px,4vw,44px) 0 0}
+.who-h{font-size:clamp(22px,2.2vw,28px);margin:0 0 14px}
+.who-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.who-grid li{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:18px 20px;min-width:0}
+.who-grid h3{font-size:19px;margin:0 0 6px}
+.who-grid p{font-size:16px;line-height:1.5;color:var(--ink2);margin:0}
+@media (max-width:1100px){.v3-cmf--4{grid-template-columns:repeat(2,minmax(0,1fr))}.v3-cmf--4 li+li::before{display:none}}
+@media (max-width:720px){.who-grid,.v3-cmf--4{grid-template-columns:minmax(0,1fr)}}

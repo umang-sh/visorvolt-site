@@ -115,24 +115,27 @@
     <div class="prod-def">
       <p class="eyebrow">What VisorVolt is</p>
       <p class="prod-def-line">Software that makes physical work as measurable and fixable as software.</p>
-      <p>It uses the cameras, scanners and paperwork your site already has. It checks what actually happened, tells you how accurate each number is, and turns every mismatch into a next step your people approve.</p>
-      <ol class="prod-steps">
-        <li><b>Check</b> Counts, inspections and quality checks, each with its video clip. <span class="st st--live">Live</span></li>
-        <li><b>Measure</b> The error of every check, measured on your site against a person&rsquo;s blind count. <span class="st st--trial">In trial</span></li>
-        <li><b>Fix</b> Each mismatch ends in one next step your person approves, edits or rejects. <span class="st st--dev">In development</span></li>
+      <p class="prod-tag">AI decides. People act.</p>
+      <p>It uses the cameras, scanners and paperwork your site already has. The AI decides every verdict and measures its own accuracy. Each finding becomes a work order your people carry out.</p>
+      <ol class="prod-steps prod-steps--loop">
+        <li><b>Check</b> The AI inspects photos, clips or your existing cameras and decides for every checkpoint: pass, or flagged with the reason marked on the image. It also counts events, such as cartons, pallets and trucks. <span class="st st--live">Live in production</span></li>
+        <li><b>Measure</b> Before a check goes live, its error is measured against people on days and sites it has never seen. You see the accuracy of each check and agree the pass mark. <span class="st st--live">Live in production</span></li>
+        <li><b>Fix</b> Each finding becomes a work order with concrete steps, a priority, a due date and a team. The technician sends an after-photo and the AI verifies the fix before it closes. <span class="st st--trial">Live in sandbox</span></li>
+        <li><b>Improve</b> Disputes and confirmed fixes become training examples. A new model goes live only if it beats the current one on your own held-out photos. <span class="st st--dev">In development</span></li>
       </ol>
+      <p class="prod-status-note">Fix runs in our sandbox on real customer photos and reaches customers&rsquo; field teams in their rollout. Improve is partly built; the automatic loop is in development.</p>
     </div>
 
     <figure class="con">
       <div class="con-bar"><b>VisorVolt console</b><span class="tag-illus">Illustration &middot; example screen</span></div>
-      <div class="con-body" role="img" aria-label="Illustration of the VisorVolt console. On the left, three sites. In the middle, a Today inbox with three checks waiting for a person. On the right, an open review card: camera count 48 against dispatch slip 50, clip attached, a proposed next step to recount before the gate pass, and Approve, Edit and Reject buttons.">
+      <div class="con-body" role="img" aria-label="Illustration of the VisorVolt console. On the left, three sites. In the middle, a Today list with three work orders open. On the right, one work order: the AI found a camera count of 48 against a dispatch slip of 50, clip attached, and decided it is flagged. The work order is to recount before the gate pass, high priority, due today, for the dispatch team, closed when the after-photo is confirmed.">
         <div class="con-rail">
           <div class="con-nav"><span class="is-cur">Today<i>3</i></span><span>Checks</span><span>Sites</span><span>Records<em class="con-pin">4</em></span></div>
           <span class="con-k">Sites</span>
           <div class="con-sites"><span><span class="live-dot" aria-hidden="true"></span>Plant 1</span><span><span class="live-dot" aria-hidden="true"></span>Plant 2</span><span><span class="live-dot" aria-hidden="true"></span>Warehouse</span></div>
         </div>
         <div class="con-inbox">
-          <div class="con-h"><b>Today</b><span>3 need a person</span></div>
+          <div class="con-h"><b>Today</b><span>3 work orders open</span></div>
           <div class="con-row is-open"><span class="con-kind">Count</span><b>Cartons loaded at dispatch</b><span class="con-val">48 &ne; 50</span></div>
           <div class="con-row"><span class="con-kind">Quality</span><b>Caps in place on the tray</b><span class="con-val">23 of 24</span></div>
           <div class="con-row"><span class="con-kind">Inspection</span><b>Bolts on the joint</b><span class="con-val">7 of 8</span></div>
@@ -140,27 +143,36 @@
           <div class="con-row con-row--ok"><span class="con-kind">Arrival</span><b>Truck at the bay</b><span class="con-val">On time</span></div>
         </div>
         <div class="con-card">
-          <div class="cc-top"><span class="cc-k">Review &middot; count</span><span class="cc-clip"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>Clip attached</span></div>
+          <div class="cc-top"><span class="cc-k">Work order &middot; count</span><span class="cc-clip"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>Clip attached</span></div>
           <div class="con-title">Cartons loaded at dispatch</div>
           <div class="con-clip"><img src="../assets/clips/01-dock-cartons.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
           <div class="con-nums"><em class="con-pin">1</em><div><span class="cc-k">Camera count</span><span class="con-v">48</span></div><span class="con-ne" aria-hidden="true">&ne;</span><div><span class="cc-k">Dispatch slip</span><span class="con-v con-v--warn">50</span></div></div>
-          <div class="con-next"><span class="cc-k"><em class="con-pin">2</em>Proposed next step</span><span>Recount before the gate pass</span></div>
-          <div class="con-foot"><em class="con-pin">3</em><span class="cc-btn cc-btn--ok"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Approve</span><span class="cc-btn">Edit</span><span class="cc-btn">Reject</span></div>
+          <div class="con-next"><span class="cc-k"><em class="con-pin">2</em>Work order</span><span>Recount before the gate pass &middot; High &middot; Due today &middot; Dispatch team</span></div>
+          <div class="con-foot"><em class="con-pin">3</em><span class="cc-btn cc-btn--ok"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Closes when the after-photo is confirmed</span></div>
         </div>
       </div>
       <figcaption class="con-cap">
-        <p class="con-lead">Every check ends in a next step your team approves, with the clip attached.</p>
+        <p class="con-lead">The AI decides. Your people act, with the clip attached.</p>
         <ol class="con-steps">
-          <li><span class="con-pin">1</span><span><b>Mismatch found.</b> <span>The camera and the record disagree.</span></span></li>
-          <li><span class="con-pin">2</span><span><b>Next step proposed.</b> <span>One clear step, with the clip.</span></span></li>
-          <li><span class="con-pin">3</span><span><b>Your person approves.</b> <span>Approve, edit or reject. Nothing acts on its own.</span></span></li>
-          <li><span class="con-pin">4</span><span><b>Logged.</b> <span>The reason and the outcome are kept.</span></span></li>
+          <li><span class="con-pin">1</span><span><b>Verdict decided.</b> <span>The AI finds the mismatch and flags it, with the reason marked on the image.</span></span></li>
+          <li><span class="con-pin">2</span><span><b>Work order issued.</b> <span>Steps, priority, due date and team.</span></span></li>
+          <li><span class="con-pin">3</span><span><b>Fix confirmed.</b> <span>The technician sends an after-photo. The AI checks it before the order closes.</span></span></li>
+          <li><span class="con-pin">4</span><span><b>Logged.</b> <span>The reason and the outcome are kept. A dispute goes to a person.</span></span></li>
         </ol>
       </figcaption>
     </figure>
 
+    <div class="who">
+      <h2 class="who-h">Who decides what</h2>
+      <ul class="who-grid">
+        <li><h3>The AI decides</h3><p>Every verdict: pass, or flagged with the reason. Every count. The work order for each finding.</p></li>
+        <li><h3>Your people act</h3><p>They do the work and send the after-photo. They step in on a dispute, not on every routine verdict.</p></li>
+        <li><h3>You approve the rules</h3><p>The operating rules, the pass mark for each check, and each model release.</p></li>
+      </ul>
+    </div>
+
     <div class="prod-end">
-      <p class="prod-note"><b>Live today:</b> count checks in production at a customer, running on site with no internet, with every mismatch going to a person with the clip. <b>In development:</b> the full check catalogue, the next step on every review card, and learning from your team&rsquo;s reviews.</p>
+      <p class="prod-note"><b>Live in production:</b> checks and counts running on site with no internet, and the measured error of each check. <b>Live in sandbox:</b> work orders with after-photo verification, on real customer photos. <b>In development:</b> the automatic improve loop.</p>
       <a href="mailto:umang@visorvolt.ai?subject=Start%20with%20one%20check" class="btn-primary">Start with one check &rarr;</a>
     </div>
   </div>
@@ -182,7 +194,7 @@
         <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 10V5h5M28 10V5h-5M4 22v5h5M28 22v5h-5M10 11h12v10H10z"/></svg></span><div><span class="pp-n">02 Tune</span><h3>Tuned to your site</h3><p>Your cameras, your light, your products. In our tests, 40 photos from the right site beat 22,518 from elsewhere. <a href="../why/">Why your own site wins &rarr;</a></p></div></li>
         <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M12 6H8v22h16V6h-4M12 4h8v5h-8zM11.5 18l3.5 3.5 6-7"/></svg></span><div><span class="pp-n">03 Measure</span><h3>Checked against your people</h3><p>The camera&rsquo;s result next to your own people&rsquo;s, before go-live.</p></div></li>
         <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 10h14a2.5 2.5 0 012.5 2.5v7A2.5 2.5 0 0119 22H5a2.5 2.5 0 01-2.5-2.5v-7A2.5 2.5 0 015 10zM21.5 14l7-3.5v11l-7-3.5z"/><circle cx="8" cy="14.5" r="1.6"/></svg></span><div><span class="pp-n">04 Run</span><h3>Running on your cameras</h3><p>On site, with <a href="../no-internet/">no internet needed</a>. Or from phone and drone photos.</p></div></li>
-        <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5a11 11 0 11-10.4 7.4M3 7.5l2.8 5 5-2.3M11.5 16.5l3.2 3.2 5.8-6.8"/></svg></span><div><span class="pp-n">05 Improve</span><h3>Self-improving after go-live</h3><p>It finds its own misses and gets better. A person approves every change.</p></div></li>
+        <li><span class="pp-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5a11 11 0 11-10.4 7.4M3 7.5l2.8 5 5-2.3M11.5 16.5l3.2 3.2 5.8-6.8"/></svg></span><div><span class="pp-n">05 Improve</span><h3>Self-improving after go-live</h3><p>A new model goes live only if it beats the current one on your own photos. You approve each release. <span class="st st--dev">In development</span></p></div></li>
       </ol>
 
       <div class="report-col">
@@ -213,11 +225,11 @@
     <div class="sec-head">
       <div><p class="eyebrow">Runs on your site</p>
       <h2 id="ops-h">On your cameras, on your site. <em>No internet needed.</em></h2></div>
-      <p class="section-sub">It runs on a server at your site and keeps working when the internet goes down. Slow line, unreliable line or no line at all: the counting, the review and the reports run on site. Your footage stays with you.</p>
+      <p class="section-sub">It runs on a server at your site and keeps working when the internet goes down. Slow line, unreliable line or no line at all: the checks, the counts and the reports run on site. Your footage stays with you.</p>
     </div>
     <ul class="uc uc--3">
       <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="7" width="20" height="18" rx="2"/><path d="M23 13l6-3v12l-6-3"/></svg></span><h3>The cameras you have</h3><p>No new hardware on the line. We work with the cameras and recorder already on site.</p><a class="text-link" href="../no-internet/">Runs with no internet &rarr;</a></li>
-      <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5a11 11 0 11-10.4 7.4M3 7.5l2.8 5 5-2.3M11.5 16.5l3.2 3.2 5.8-6.8"/></svg></span><h3>Self-improving</h3><p>It finds its own misses and gets better after go-live. A person approves every change.</p><a class="text-link" href="../self-improving/">How it improves itself &rarr;</a></li>
+      <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5a11 11 0 11-10.4 7.4M3 7.5l2.8 5 5-2.3M11.5 16.5l3.2 3.2 5.8-6.8"/></svg></span><h3>Self-improving</h3><p>Disputes and confirmed fixes become training examples. A new model goes live only if it beats the current one on your own photos, and you approve each release.</p><a class="text-link" href="../self-improving/">How it improves itself &rarr;</a></li>
       <li><span class="uc-ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4l10 4v8c0 6-4.5 10-10 12C10.5 26 6 22 6 16V8zM11.5 16l3.5 3.5 6-7"/></svg></span><h3>Why not general AI</h3><p>General AI has seen the internet, not your site. Each check is tuned and measured on your own footage.</p><a class="text-link" href="../why/">Why general AI is not enough &rarr;</a></li>
     </ul>
   </div>
